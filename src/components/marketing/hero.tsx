@@ -88,18 +88,16 @@ export function Hero() {
                         className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4"
                     >
                         <a
-                            href={CALENDLY_URL}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                            href="tel:+18334588777"
                             className="w-full sm:w-auto"
                         >
                             <Button
                                 size="lg"
                                 variant="intelligence"
-                                className="w-full gap-2 group h-12 px-10 rounded-2xl font-bold text-lg shadow-xl shadow-primary/20 hover:scale-105 transition-all"
+                                className="w-full gap-2 h-12 px-10 rounded-2xl font-bold text-lg shadow-xl shadow-primary/20 hover:scale-105 transition-all"
                             >
-                                See What Your Property Could Earn
-                                <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
+                                <Phone className="w-5 h-5" />
+                                Speak With Our Team
                             </Button>
                         </a>
 
@@ -112,10 +110,10 @@ export function Hero() {
                             <Button
                                 size="lg"
                                 variant="outline"
-                                className="w-full gap-2 h-12 px-10 rounded-2xl font-bold text-lg border-2 hover:bg-primary/5 transition-all"
+                                className="w-full gap-2 group h-12 px-10 rounded-2xl font-bold text-lg border-2 hover:bg-primary/5 transition-all"
                             >
-                                <Phone className="w-5 h-5" />
-                                Speak With Our Team
+                                See What Your Property Could Earn
+                                <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
                             </Button>
                         </a>
                     </motion.div>
