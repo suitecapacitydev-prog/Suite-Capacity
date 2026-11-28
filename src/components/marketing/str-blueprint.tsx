@@ -82,7 +82,7 @@ export const STRBlueprint = () => {
                                 </Button>
                             </a>
                             
-                            <a href="tel:+18553034545" className="flex-1">
+                            <a href="tel:+18334588777" className="flex-1">
                                 <Button size="lg" variant="outline" className="w-full gap-2 h-14 rounded-2xl font-bold text-lg border-2 hover:bg-primary/5 transition-all">
                                     <Phone className="w-5 h-5" />
                                     Call Now
