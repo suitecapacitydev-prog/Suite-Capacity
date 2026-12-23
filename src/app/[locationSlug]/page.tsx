@@ -1,6 +1,11 @@
 import { getMarketBySlug, getSubMarketBySlug, toClientMarket } from '@/data/markets';
+import { getTownHubBySlug } from '@/data/town-hubs';
 import { MarketHubView } from '@/components/seo/market-hub-view';
 import { LocalSubpageView } from '@/components/seo/local-subpage-view';
+import { TownHubView } from '@/components/seo/town-hub-view';
+import { JsonLd } from '@/components/seo/json-ld';
+import { faqPageJsonLd } from '@/lib/schema';
+import { SITE_URL } from '@/lib/site-config';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 
@@ -12,8 +17,18 @@ interface LocationPageProps {
 
 export async function generateMetadata({ params }: LocationPageProps): Promise<Metadata> {
   const { locationSlug } = await params;
+  const hub = getTownHubBySlug(locationSlug);
 
-  // Check if it's a main market
+  if (hub) {
+    return {
+      title: `${hub.name} Airbnb & Short-Term Rental Management | Suite Capacity`,
+      description: hub.heroLead,
+      alternates: {
+        canonical: `/${locationSlug}`,
+      },
+    };
+  }
+
   const market = getMarketBySlug(locationSlug);
   if (market) {
     return {
@@ -25,7 +40,6 @@ export async function generateMetadata({ params }: LocationPageProps): Promise<M
     };
   }
 
-  // Check if it's a sub-market
   const subMarketData = getSubMarketBySlug(locationSlug);
   if (subMarketData) {
     const { subMarket } = subMarketData;
@@ -43,14 +57,27 @@ export async function generateMetadata({ params }: LocationPageProps): Promise<M
 
 export default async function LocationPage({ params }: LocationPageProps) {
   const { locationSlug } = await params;
+  const hub = getTownHubBySlug(locationSlug);
 
-  // Render main market page
+  if (hub) {
+    const subMarketData = getSubMarketBySlug(locationSlug);
+    if (!subMarketData) {
+      notFound();
+    }
+
+    return (
+      <>
+        <JsonLd data={faqPageJsonLd(hub.faqs, `${SITE_URL}/${hub.slug}`)} />
+        <TownHubView market={toClientMarket(subMarketData.market)} hub={hub} />
+      </>
+    );
+  }
+
   const market = getMarketBySlug(locationSlug);
   if (market) {
     return <MarketHubView market={toClientMarket(market)} />;
   }
 
-  // Render local subpage
   const subMarketData = getSubMarketBySlug(locationSlug);
   if (subMarketData) {
     return (
@@ -61,6 +88,5 @@ export default async function LocationPage({ params }: LocationPageProps) {
     );
   }
 
-  // If neither, fallback to 404 so Next.js handles other missing routes gracefully
   notFound();
 }
