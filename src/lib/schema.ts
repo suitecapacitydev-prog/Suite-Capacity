@@ -52,6 +52,12 @@ export function localBusinessJsonLd() {
       'Toms River Airbnb management',
       'Ortley Beach Airbnb management',
       'Seaside Park Airbnb management',
+      'Long Beach Island Airbnb management',
+      'Beach Haven Airbnb management',
+      'Asbury Park Airbnb management',
+      'Belmar Airbnb management',
+      'Wildwood Airbnb management',
+      'Ocean City Airbnb management',
       'Jersey Shore short-term rental laws',
     ],
     potentialAction: {

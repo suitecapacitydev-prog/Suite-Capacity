@@ -66,6 +66,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         'toms-river-airbnb-management',
         'ortley-beach-airbnb-management',
         'seaside-park-airbnb-management',
+        'long-beach-island-airbnb-management',
+        'beach-haven-airbnb-management',
+        'asbury-park-airbnb-management',
+        'belmar-airbnb-management',
+        'wildwood-airbnb-management',
+        'ocean-city-airbnb-management',
       ].includes(sub.slug);
       entries.push({
         url: `${SITE_URL}/${sub.slug}`,

@@ -109,13 +109,140 @@ export const STR_LAW_TOWNS: TownLawSummary[] = [
       { label: 'Seaside Park Code Enforcement', href: 'https://www.seasideparknj.org/departments/code_enforcement.php' },
     ],
   },
+  {
+    name: 'Long Beach Island',
+    href: '/long-beach-island-airbnb-management',
+    jurisdiction: 'Six LBI municipalities; Long Beach Township is the largest',
+    minStay:
+      'Long Beach Island spans Barnegat Light, Harvey Cedars, Surf City, Ship Bottom, Long Beach Township, and Beach Haven. Each municipality keeps its own rental rules. Confirm the town that governs the address. This summary details Long Beach Township.',
+    permit:
+      'Long Beach Township’s 2026 Business / Rental Registration is due by March 31. The form lists a $125 rental fee before March 31, a $250 fee after March 31, and a $100 insurance filing fee. The Township Construction and Zoning page points owners to the Ocean County Fire Marshal’s Fire Code for Residential Rental Properties.',
+    insurance:
+      'Township Chapter 104 requires at least $500,000 in liability coverage, or $300,000 for an owner-occupied multifamily home of four or fewer units. File the certificate with the Municipal Clerk within 30 days of issuance or renewal. The filing fee is $100.',
+    sources: [
+      {
+        label: 'Long Beach Township Chapter 104: Business and Rental Insurance Registration',
+        href: 'https://ecode360.com/print/LO1479?guid=44870415,44870416,44870419,44870423,44870424,44870425',
+      },
+      { label: 'Long Beach Township official portal', href: 'https://www.longbeachtownship.com/' },
+      {
+        label: '2026 Long Beach Township Business / Rental Registration',
+        href: 'https://www.longbeachtownship.com/wp-content/uploads/2026/01/2026-Business-Rental-application-1.pdf',
+      },
+    ],
+  },
+  {
+    name: 'Beach Haven',
+    href: '/beach-haven-airbnb-management',
+    jurisdiction: 'Borough of Beach Haven, Long Beach Island',
+    minStay:
+      'Chapter 155, amended in 2026 by Ordinance 2026-4C, defines a seasonal rental as not more than 125 consecutive days and a long-term rental as 126 or more consecutive days by the same tenant.',
+    permit:
+      'Register with the Borough Clerk prior to occupancy. Seasonal rentals register once a year prior to May 31. Seasonal fees are $35 on or before May 31 and $70 after May 31. Long-term registration is $35 on a tenant change. Unregistered occupancy can bring a $250 to $1,200 penalty. Seasonal fire inspections are due before May 31.',
+    insurance:
+      'Chapter 155 and the 2026 rental requirements letter require liability insurance proof, generally at least $500,000, filed with registration under P.L. 2022, c. 92.',
+    sources: [
+      { label: 'Borough Code Chapter 155: Rental Property', href: 'https://ecode360.com/8939023' },
+      {
+        label: 'Notice of Final Adoption, Ordinance 2026-4C',
+        href: 'https://beachhaven-nj.gov/notice-of-final-adoption-2026-4c-rental-property-registration/',
+      },
+      {
+        label: 'Official 2026 Beach Haven Rental Requirements letter',
+        href: 'https://beachhaven-nj.gov/wp-content/uploads/2026/03/UPDATED-Letter-about-Rental-Requirements.pdf',
+      },
+    ],
+  },
+  {
+    name: 'Asbury Park',
+    href: '/asbury-park-airbnb-management',
+    jurisdiction: 'City of Asbury Park',
+    minStay:
+      'Article 13-1300 defines a short-term rental as 30 or fewer consecutive days, up to 180 cumulative days in a calendar year. Stays of more than 30 continuous days with the same occupant are not short-term rental property. Short-term rentals are limited to qualifying owner-occupied principal-residence classes.',
+    permit:
+      'An STR Permit and Certificate of Inspection are required before renting or advertising. The permit is non-transferable. City packets list a $500 initial application, a $100 renewal, and an $85 reinspection. Principal-residence proof includes a NJ ID, 1040 tax return, and a bank statement from the past three months.',
+    insurance:
+      'The official registration and renewal packets require general liability insurance of at least $500,000 in the owner’s name for the permit period.',
+    sources: [
+      { label: 'City Code Article 13-1300: Short-Term Rentals', href: 'https://ecode360.com/34671942' },
+      {
+        label: 'Official Asbury Park STR Registration Process',
+        href: 'https://www.cityofasburypark.com/DocumentCenter/View/5833',
+      },
+      {
+        label: 'Official Asbury Park STR Renewal Process',
+        href: 'https://www.cityofasburypark.com/DocumentCenter/View/5832',
+      },
+    ],
+  },
+  {
+    name: 'Belmar',
+    href: '/belmar-airbnb-management',
+    jurisdiction: 'Borough of Belmar',
+    minStay:
+      'Chapter 26 Article II requires a Summer Rental License before occupancy of a rental under 175 consecutive days. A Special License is available for short-term rentals of 31 days or less to different tenants during a window of less than 175 days. Article III defines a seasonal rental as less than one year and including any part of May 15 to September 15.',
+    permit:
+      'Housing Department inspection is required. No temporary or conditional licenses are issued. Maximum occupancy is calculated under PM-405 and posted in the unit. Applications are filed through the SDL Portal. Two substantiated complaints can trigger an Animal House bond, and two convictions in a licensing year can support suspension or revocation.',
+    insurance:
+      'Confirm current liability insurance filings with Belmar Housing when you apply. New Jersey P.L. 2022, c. 92 generally requires at least $500,000 in rental liability coverage.',
+    sources: [
+      {
+        label: 'Borough Code Chapter 26 Article II: Licensing of Public Accommodations',
+        href: 'https://ecode360.com/35397399',
+      },
+      { label: 'Borough Code Chapter 26 Article III: Rental Property', href: 'https://ecode360.com/35397555' },
+      {
+        label: 'Belmar Housing: Rental Licenses and SDL Portal filing',
+        href: 'https://belmar.com/departments/community-development/housing/property-inspection-rental-sales',
+      },
+    ],
+  },
+  {
+    name: 'Wildwood',
+    href: '/wildwood-airbnb-management',
+    jurisdiction: 'City of Wildwood; Wildwood Island also includes North Wildwood, Wildwood Crest, and West Wildwood',
+    minStay:
+      'City of Wildwood Chapter 22 defines a short-term rental as less than 175 consecutive days, including any tenancy between May 1 and September 30. Confirm rules with the municipality that governs the address.',
+    permit:
+      'Rental properties must be inspected and licensed annually. A Mercantile / Rental Permit from the City Clerk and Landlord Registration are required. Chapter 23 requires a tenant register filed with the Police Department before occupancy and a Cape May County resident contact person on the mercantile license application.',
+    insurance:
+      'Confirm current liability insurance filings with the City of Wildwood when you apply for the Rental Permit.',
+    sources: [
+      {
+        label: 'City of Wildwood Chapter 22: Rental Permit Regulations',
+        href: 'https://ecode360.com/print/WI2993?guid=34856851',
+      },
+      {
+        label: 'City of Wildwood Chapter 23: Registration of Tenants',
+        href: 'https://ecode360.com/34857098',
+      },
+    ],
+  },
+  {
+    name: 'Ocean City',
+    href: '/ocean-city-airbnb-management',
+    jurisdiction: 'City of Ocean City',
+    minStay:
+      'The official rental registration application distinguishes residential seasonal short-term rentals from year-round rentals with a lease period of 175 days or more. Confirm current stay rules with the Licensing Office.',
+    permit:
+      'Volume I, Section 5-1 requires an annual Mercantile License / Rental Registration for residential rentals. The application cites Municipal Ordinance 5-2. Renewals are invoiced before a June 30 due date. The Licensing Office is at 115 12th Street, 609-399-6111 extension 9701.',
+    insurance:
+      'The application requires an annual certificate of liability insurance under N.J.S.A. 40A:10A, the insurance rule associated with P.L. 2022, c. 92. One- and two-family residential rentals also need smoke and carbon monoxide alarm certification.',
+    sources: [
+      { label: 'City of Ocean City Mercantile Licensing FAQ', href: 'https://www.ocnj.us/mercantile' },
+      {
+        label: 'Official Ocean City Application for Rental Registration',
+        href: 'https://www.ocnj.us/media/KnightBuilding/Mercantile%20Licensing/rental-registration.pdf',
+      },
+    ],
+  },
 ];
 
 export const STR_LAW_FAQS = [
   {
     question: 'Which Jersey Shore towns does this STR ordinance guide cover?',
     answer:
-      'This guide covers Seaside Heights, Lavallette, Point Pleasant Beach, Toms River, Ortley Beach, and Seaside Park. Each town hub links to official municipal sources. Ortley Beach is part of Toms River Township, so it follows Township rules rather than a separate borough code.',
+      'This guide covers 12 Jersey Shore markets: Seaside Heights, Lavallette, Point Pleasant Beach, Toms River, Ortley Beach, Seaside Park, Long Beach Island, Beach Haven, Asbury Park, Belmar, Wildwood, and Ocean City. Each town hub links to official municipal sources. Ortley Beach is part of Toms River Township. Long Beach Island spans six municipalities, and Wildwood Island spans four.',
   },
   {
     question: 'What is the Point Pleasant Beach short-term rental minimum stay?',
@@ -151,5 +278,15 @@ export const STR_LAW_FAQS = [
     question: 'How can Suite Capacity help with Jersey Shore rental compliance?',
     answer:
       'Suite Capacity manages listing, pricing, guest operations, turnovers, and local coordination for owners in the covered towns. Request a free revenue audit and book a discovery call to review the property, the town rules, and the seasonal calendar.',
+  },
+  {
+    question: 'Does Asbury Park allow short-term rentals in non-owner-occupied homes?',
+    answer:
+      'Generally no. Asbury Park limits short-term rentals of 30 or fewer consecutive days to qualifying owner-occupied principal-residence classes, capped at 180 cumulative days a year. Non-owner-occupied investment properties should plan around stays of more than 30 continuous days unless the City confirms a current exemption.',
+  },
+  {
+    question: 'Are Long Beach Island rental rules the same in every town?',
+    answer:
+      'No. LBI spans Barnegat Light, Harvey Cedars, Surf City, Ship Bottom, Long Beach Township, and Beach Haven. Long Beach Township is the largest jurisdiction. Beach Haven has its own Chapter 155 registration rules, including a May 31 seasonal deadline. Confirm the municipality on the tax bill.',
   },
 ];

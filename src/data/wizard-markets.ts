@@ -85,34 +85,71 @@ export const WIZARD_MARKETS: WizardMarket[] = [
   {
     id: 'belmar-airbnb-management',
     name: 'Belmar',
-    desc: 'Coming Soon. Classic Monmouth County beach town with strong summer weekend demand.',
-    status: 'coming-soon',
+    desc: 'Monmouth County beach and marina town with summer and weekend demand.',
+    status: 'active',
     icon: Waves,
     towns: ['belmar'],
   },
   {
     id: 'asbury-park-airbnb-management',
     name: 'Asbury Park',
-    desc: 'Coming Soon. Revitalized boardwalk destination with growing STR demand.',
-    status: 'coming-soon',
+    desc: 'Owner-occupied STR rules, with 31-day stays for non-owner-occupied homes.',
+    status: 'active',
     icon: Waves,
     towns: ['asbury park'],
   },
   {
-    id: 'wildwood-cape-may-airbnb-management',
-    name: 'Wildwood & Cape May',
-    desc: 'Coming Soon. From iconic boardwalk peaks to Victorian Cape May elegance.',
-    status: 'coming-soon',
+    id: 'wildwood-airbnb-management',
+    name: 'Wildwood',
+    desc: 'Boardwalk and free-beach family market on Wildwood Island.',
+    status: 'active',
     icon: Waves,
-    towns: ['wildwood', 'cape may', 'north wildwood'],
+    towns: ['wildwood', 'city of wildwood', 'north wildwood', 'wildwood crest', 'west wildwood'],
   },
   {
-    id: 'long-beach-island-beach-haven-airbnb-management',
-    name: 'Long Beach Island & Beach Haven',
-    desc: 'Coming Soon. LBI\'s 18-mile barrier island and Beach Haven hub.',
+    id: 'long-beach-island-airbnb-management',
+    name: 'Long Beach Island',
+    desc: 'Eighteen-mile barrier island spanning six separate municipalities.',
+    status: 'active',
+    icon: Waves,
+    towns: [
+      'long beach island',
+      'lbi',
+      'barnegat light',
+      'harvey cedars',
+      'surf city',
+      'ship bottom',
+      'long beach township',
+      'north beach haven',
+      'south beach haven',
+      'brant beach',
+      'loveladies',
+      'holgate',
+    ],
+  },
+  {
+    id: 'beach-haven-airbnb-management',
+    name: 'Beach Haven',
+    desc: 'Walkable historic Queen City district on Long Beach Island.',
+    status: 'active',
+    icon: Waves,
+    towns: ['beach haven'],
+  },
+  {
+    id: 'ocean-city-airbnb-management',
+    name: 'Ocean City',
+    desc: 'Family resort market with weekly summer and shoulder-season stays.',
+    status: 'active',
+    icon: Waves,
+    towns: ['ocean city'],
+  },
+  {
+    id: 'cape-may-airbnb-management',
+    name: 'Cape May',
+    desc: 'Coming Soon. Victorian Cape May market with a distinct seasonal calendar.',
     status: 'coming-soon',
     icon: Waves,
-    towns: ['long beach island', 'beach haven', 'ship bottom', 'surf city', 'harvey cedars'],
+    towns: ['cape may'],
   },
 ];
 
@@ -141,6 +178,17 @@ export function getWizardMarketByTownQuery(query: string): WizardMarket | undefi
     return market.towns.some((town) => town === normalized);
   });
   if (exact) return exact;
+
+  if (
+    normalized === 'long beach island beach haven' ||
+    normalized === 'lbi beach haven'
+  ) {
+    return WIZARD_MARKETS.find((market) => market.id === 'long-beach-island-airbnb-management');
+  }
+
+  if (normalized === 'wildwood cape may') {
+    return WIZARD_MARKETS.find((market) => market.id === 'wildwood-airbnb-management');
+  }
 
   return getWizardMarketByAddress(normalized);
 }

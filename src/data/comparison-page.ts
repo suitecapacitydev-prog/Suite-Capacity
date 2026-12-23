@@ -22,7 +22,7 @@ export const COMPARISON_FAQS = [
   {
     question: 'Why do Jersey Shore municipal permits matter when choosing a manager?',
     answer:
-      'Seaside Heights, Lavallette, Point Pleasant Beach, Toms River, Ortley Beach, and Seaside Park each have their own rental registration, inspection, insurance, and advertising rules. A manager who does not track those local steps can leave the owner advertising before the town process is complete. Suite Capacity builds the operating plan around the town that actually governs the address.',
+      'Seaside Heights, Lavallette, Point Pleasant Beach, Toms River, Ortley Beach, Seaside Park, Long Beach Island, Beach Haven, Asbury Park, Belmar, Wildwood, and Ocean City each have their own rental registration, inspection, insurance, and advertising rules. A manager who does not track those local steps can leave the owner advertising before the town process is complete. Suite Capacity builds the operating plan around the town that actually governs the address.',
   },
   {
     question: 'Does Suite Capacity publish competitor fees or performance claims?',
@@ -44,7 +44,7 @@ export const COMPARISON_FAQS = [
 export const COMPARISON_ROWS = [
   {
     factor: 'Operating footprint',
-    suite: 'Local Ocean County full-service management for Jersey Shore vacation rentals.',
+    suite: 'Local full-service management for Jersey Shore vacation rentals across Ocean, Monmouth, and Cape May County towns.',
     evolve: 'National platform focused on marketing, pricing, distribution, and guest communication.',
     vacasa: 'National vacation rental manager with full-service plans and local support teams.',
     awning: 'National management platform with tiered plans and local vendor coordination.',
@@ -72,7 +72,7 @@ export const COMPARISON_ROWS = [
   },
   {
     factor: 'Seasonal Jersey Shore pricing',
-    suite: 'Minimum stays and rates follow town calendars such as Point Pleasant Beach May 15–September 30 and Toms River barrier island April 1–November 30.',
+    suite: 'Minimum stays and rates follow town calendars such as Point Pleasant Beach May 15–September 30, Toms River barrier island April 1–November 30, and Asbury Park’s 30-day / 180-day owner-occupied STR rules.',
     evolve: 'Dynamic pricing within owner-set guardrails such as minimum rates and minimum stays.',
     vacasa: 'Technology-driven pricing across listed channels, with owner reporting through Vacasa tools.',
     awning: 'Dynamic pricing based on demand and seasonality, according to Awning’s public description.',

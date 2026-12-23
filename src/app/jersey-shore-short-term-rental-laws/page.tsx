@@ -15,7 +15,7 @@ import { Phone, Sparkles, TrendingUp } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Jersey Shore Short-Term Rental Laws and Permits by Town | Suite Capacity',
   description:
-    'Verified short-term rental rules, minimum-stay windows, permit and inspection steps, and NJ P.L. 2022, c. 92 insurance notes for Seaside Heights, Lavallette, Point Pleasant Beach, Toms River, Ortley Beach, and Seaside Park.',
+    'Verified short-term rental rules, minimum-stay windows, permit and inspection steps, and NJ P.L. 2022, c. 92 insurance notes for 12 Jersey Shore markets, including Long Beach Island, Beach Haven, Asbury Park, Belmar, Wildwood, and Ocean City.',
   alternates: {
     canonical: STR_LAWS_PATH,
   },
@@ -36,7 +36,7 @@ export default function StrLawsPage() {
             <span className="text-primary">by town</span>
           </h1>
           <p className="text-xl text-black/60 font-medium mb-10 leading-relaxed max-w-3xl mx-auto">
-            A working owner guide to verified minimum-stay windows, permit and inspection steps, advertising rules, and the New Jersey P.L. 2022, c. 92 insurance mandate across six Ocean County towns. Confirm every requirement with the municipality before you advertise or host.
+            A working owner guide to verified minimum-stay windows, permit and inspection steps, advertising rules, and the New Jersey P.L. 2022, c. 92 insurance mandate across 12 Jersey Shore markets. Confirm every requirement with the municipality before you advertise or host.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link href="/wizard">
@@ -60,7 +60,7 @@ export default function StrLawsPage() {
         <div className="container mx-auto px-6 max-w-4xl">
           <h2 className="text-3xl font-black tracking-tight mb-6 text-center">Verification disclaimer</h2>
           <p className="text-lg text-black/70 font-medium leading-relaxed">
-            This guide summarizes official municipal sources for Suite Capacity owner education. It is not legal advice. Ordinances, fees, inspection calendars, insurance portals, and enforcement practices can change. Ortley Beach is a Toms River Township neighborhood, not a separate borough. Always verify current requirements with the town that governs the property before advertising or hosting.
+            This guide summarizes official municipal sources for Suite Capacity owner education. It is not legal advice. Ordinances, fees, inspection calendars, insurance portals, and enforcement practices can change. Ortley Beach is a Toms River Township neighborhood, not a separate borough. Long Beach Island spans six municipalities, and Wildwood Island spans four. Always verify current requirements with the town that governs the property before advertising or hosting.
           </p>
         </div>
       </section>
@@ -73,8 +73,45 @@ export default function StrLawsPage() {
             Statewide insurance rule: P.L. 2022, c. 92
           </h2>
           <p>
-            New Jersey P.L. 2022, c. 92 requires owners of rental units to maintain liability insurance for negligent acts and omissions, generally in an amount of no less than $500,000 for combined property damage and bodily injury. Owner-occupied multifamily homes of four or fewer units are generally subject to a $300,000 minimum. Municipalities must keep a registration of the certificate of insurance. Point Pleasant Beach, Toms River, and Seaside Park publish local filing steps. Other towns may collect insurance proof with the rental application. Confirm the current portal and deadline with the municipality.
+            New Jersey P.L. 2022, c. 92 requires owners of rental units to maintain liability insurance for negligent acts and omissions, generally in an amount of no less than $500,000 for combined property damage and bodily injury. Owner-occupied multifamily homes of four or fewer units are generally subject to a $300,000 minimum. Municipalities must keep a registration of the certificate of insurance. Point Pleasant Beach, Toms River, Seaside Park, Long Beach Township, Beach Haven, Asbury Park, and Ocean City publish local filing steps. Other towns may collect insurance proof with the rental application. Confirm the current portal and deadline with the municipality.
           </p>
+        </div>
+      </section>
+
+      <section className="py-20 bg-white border-t border-black/5">
+        <div className="container mx-auto px-6 max-w-6xl">
+          <h2 className="text-3xl md:text-4xl font-black tracking-tight text-center mb-4">
+            Town-by-town summary
+          </h2>
+          <p className="text-lg text-black/60 font-medium leading-relaxed mb-10 text-center max-w-3xl mx-auto">
+            Twelve Jersey Shore markets, each with a dedicated owner hub. Use the table as a starting map, then read the detailed section and official sources for the town that governs the address.
+          </p>
+          <div className="overflow-x-auto rounded-3xl border border-black/5 bg-gray-50">
+            <table className="min-w-full text-left text-sm">
+              <thead className="bg-white text-black/70 uppercase tracking-widest text-xs">
+                <tr>
+                  <th className="px-4 py-4 font-black">Town</th>
+                  <th className="px-4 py-4 font-black">Jurisdiction</th>
+                  <th className="px-4 py-4 font-black">Rental window</th>
+                  <th className="px-4 py-4 font-black">Owner hub</th>
+                </tr>
+              </thead>
+              <tbody>
+                {STR_LAW_TOWNS.map((town) => (
+                  <tr key={town.name} className="border-t border-black/5 align-top">
+                    <td className="px-4 py-4 font-black text-black">{town.name}</td>
+                    <td className="px-4 py-4 text-black/70">{town.jurisdiction}</td>
+                    <td className="px-4 py-4 text-black/70">{town.minStay}</td>
+                    <td className="px-4 py-4">
+                      <Link href={town.href} className="text-primary font-bold hover:underline">
+                        Open hub
+                      </Link>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
 
