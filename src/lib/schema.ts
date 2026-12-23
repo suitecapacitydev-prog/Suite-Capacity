@@ -62,6 +62,33 @@ export function localBusinessJsonLd() {
   };
 }
 
+export function wizardApplicationJsonLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': ['WebApplication', 'SoftwareApplication'],
+    name: 'STR Blueprint AI',
+    url: `${SITE_URL}/wizard`,
+    applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Web',
+    description:
+      'Free Jersey Shore STR Blueprint AI from Suite Capacity Property Management for vacation rental owners.',
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'USD',
+    },
+    provider: {
+      '@type': 'Organization',
+      name: SITE_DBA,
+      url: SITE_URL,
+      telephone: SITE_PHONE.e164,
+      email: SITE_EMAIL,
+    },
+    telephone: SITE_PHONE.e164,
+    email: SITE_EMAIL,
+  };
+}
+
 export function faqPageJsonLd(
   faqs: { question: string; answer: string }[],
   pageUrl: string,

@@ -1,14 +1,16 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import SiteShell from '@/components/layout/site-shell';
 import { JsonLd } from '@/components/seo/json-ld';
 import { RevenueAuditForm } from '@/components/seo/revenue-audit-form';
 import { OwnerResourceLinks } from '@/components/seo/owner-resource-links';
+import { StrBlueprintCallout } from '@/components/seo/str-blueprint-cta';
 import { Button } from '@/components/ui/button';
 import { COMPARISON_FAQS, COMPARISON_ROWS } from '@/data/comparison-page';
 import { COMPARISON_PATH } from '@/data/owner-resources';
 import { faqPageJsonLd } from '@/lib/schema';
-import { CALENDLY_URL, SITE_PHONE, SITE_URL } from '@/lib/site-config';
-import { Calendar, Phone, TrendingUp } from 'lucide-react';
+import { SITE_PHONE, SITE_URL } from '@/lib/site-config';
+import { Phone, Sparkles, TrendingUp } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Jersey Shore Airbnb Management vs Evolve, Vacasa, and Awning | Suite Capacity',
@@ -37,14 +39,14 @@ export default function ComparisonPage() {
             Suite Capacity is a local full-service manager for Jersey Shore vacation rentals. Evolve, Vacasa, and Awning are national platforms with different operating models. This page compares structure: who is on the ground, who tracks town permits, and who owns seasonal calendar rules. It does not invent competitor fees or performance metrics.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="#revenue-audit">
+            <Link href="/wizard">
               <Button className="h-14 px-8 rounded-2xl bg-primary text-white font-black uppercase tracking-widest gap-2 shadow-xl shadow-primary/20 border-none">
-                Free revenue audit <TrendingUp className="w-5 h-5" />
+                Get Your Free STR Blueprint AI <Sparkles className="w-5 h-5" />
               </Button>
-            </a>
-            <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
+            </Link>
+            <a href="#revenue-audit">
               <Button variant="outline" className="h-14 px-8 rounded-2xl font-black uppercase tracking-widest gap-2 border-2">
-                Book a discovery call <Calendar className="w-5 h-5" />
+                Free revenue audit <TrendingUp className="w-5 h-5" />
               </Button>
             </a>
           </div>
@@ -70,6 +72,8 @@ export default function ComparisonPage() {
           </p>
         </div>
       </section>
+
+      <StrBlueprintCallout />
 
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-6xl">

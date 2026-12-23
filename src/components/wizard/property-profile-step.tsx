@@ -28,9 +28,10 @@ interface PropertyProfileStepProps {
     qualification: any;
     updateData: (data: Partial<PropertyProfile>) => void;
     updateQualification: (data: any) => void;
+    skipAutoLocate?: boolean;
 }
 
-export function PropertyProfileStep({ data, qualification, updateData, updateQualification }: PropertyProfileStepProps) {
+export function PropertyProfileStep({ data, qualification, updateData, updateQualification, skipAutoLocate = false }: PropertyProfileStepProps) {
     const { isLoaded, loadError } = useJsApiLoader({
         id: 'google-map-script',
         googleMapsApiKey: MAPS_API_KEY,
@@ -139,10 +140,10 @@ export function PropertyProfileStep({ data, qualification, updateData, updateQua
     }, [mapsReady, applyAddressUpdate]);
 
     React.useEffect(() => {
-        if (mapsReady && !data.address) {
+        if (mapsReady && !data.address && !data.marketId && !skipAutoLocate) {
             detectLocation();
         }
-    }, [mapsReady, detectLocation, data.address]);
+    }, [mapsReady, detectLocation, data.address, data.marketId, skipAutoLocate]);
 
     const addressInputClassName =
         'w-full h-12 bg-white border-2 border-black/5 rounded-2xl p-4 pl-12 pr-12 focus:border-primary focus:outline-none transition-all text-lg font-medium shadow-sm';

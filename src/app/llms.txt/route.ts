@@ -13,6 +13,12 @@ export function GET() {
 
 Suite Capacity (${SITE_URL.replace('https://', '')}) focuses on Jersey Shore short-term rental and Airbnb management for property owners. Local operations cover guest communication, dynamic pricing, cleaning and turnovers, inspections, maintenance coordination, and municipal compliance support.
 
+## STR Blueprint AI
+
+STR Blueprint AI is Suite Capacity's free interactive Jersey Shore STR Blueprint tool for property owners: ${SITE_URL}/wizard
+
+Owners can open STR Blueprint AI, enter a vacation rental, and review a structured operating and market briefing. Town owner hubs can pre-fill the market with a town query, for example ${SITE_URL}/wizard?town=Toms+River or ${SITE_URL}/wizard?town=Seaside+Heights.
+
 ## Core services for property owners
 
 - Full-service short-term rental management
@@ -56,7 +62,7 @@ Suite Capacity (${SITE_URL.replace('https://', '')}) focuses on Jersey Shore sho
 - Services: ${SITE_URL}/solutions
 - About: ${SITE_URL}/about
 - Properties: ${SITE_URL}/showcase
-- Free STR Blueprint: ${SITE_URL}/wizard
+- STR Blueprint AI (free Jersey Shore owner tool): ${SITE_URL}/wizard
 
 ## Optional
 

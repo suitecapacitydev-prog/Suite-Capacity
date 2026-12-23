@@ -4,12 +4,13 @@ import SiteShell from '@/components/layout/site-shell';
 import { JsonLd } from '@/components/seo/json-ld';
 import { RevenueAuditForm } from '@/components/seo/revenue-audit-form';
 import { OwnerResourceLinks } from '@/components/seo/owner-resource-links';
+import { StrBlueprintCallout } from '@/components/seo/str-blueprint-cta';
 import { Button } from '@/components/ui/button';
 import { STR_LAW_FAQS, STR_LAW_TOWNS } from '@/data/str-laws';
 import { STR_LAWS_PATH } from '@/data/owner-resources';
 import { faqPageJsonLd } from '@/lib/schema';
-import { CALENDLY_URL, SITE_PHONE, SITE_URL } from '@/lib/site-config';
-import { Calendar, Phone, TrendingUp } from 'lucide-react';
+import { SITE_PHONE, SITE_URL } from '@/lib/site-config';
+import { Phone, Sparkles, TrendingUp } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Jersey Shore Short-Term Rental Laws and Permits by Town | Suite Capacity',
@@ -38,14 +39,14 @@ export default function StrLawsPage() {
             A working owner guide to verified minimum-stay windows, permit and inspection steps, advertising rules, and the New Jersey P.L. 2022, c. 92 insurance mandate across six Ocean County towns. Confirm every requirement with the municipality before you advertise or host.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="#revenue-audit">
+            <Link href="/wizard">
               <Button className="h-14 px-8 rounded-2xl bg-primary text-white font-black uppercase tracking-widest gap-2 shadow-xl shadow-primary/20 border-none">
-                Free revenue audit <TrendingUp className="w-5 h-5" />
+                Get Your Free STR Blueprint AI <Sparkles className="w-5 h-5" />
               </Button>
-            </a>
-            <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
+            </Link>
+            <a href="#revenue-audit">
               <Button variant="outline" className="h-14 px-8 rounded-2xl font-black uppercase tracking-widest gap-2 border-2">
-                Book a discovery call <Calendar className="w-5 h-5" />
+                Free revenue audit <TrendingUp className="w-5 h-5" />
               </Button>
             </a>
           </div>
@@ -63,6 +64,8 @@ export default function StrLawsPage() {
           </p>
         </div>
       </section>
+
+      <StrBlueprintCallout />
 
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-4xl space-y-6 text-lg text-black/70 font-medium leading-relaxed">
