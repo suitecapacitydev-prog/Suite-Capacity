@@ -120,6 +120,32 @@ export function getWizardMarketById(id: string): WizardMarket | undefined {
   return WIZARD_MARKETS.find((m) => m.id === id);
 }
 
+function normalizeTownQuery(value: string): string {
+  return value
+    .trim()
+    .toLowerCase()
+    .replace(/[+_]+/g, ' ')
+    .replace(/-/g, ' ')
+    .replace(/\s+/g, ' ');
+}
+
+export function getWizardMarketByTownQuery(query: string): WizardMarket | undefined {
+  const normalized = normalizeTownQuery(query);
+  if (!normalized) return undefined;
+
+  const exact = WIZARD_MARKETS.find((market) => {
+    if (normalizeTownQuery(market.name) === normalized) return true;
+    if (normalizeTownQuery(market.id.replace(/-airbnb-management$/, '')) === normalized) {
+      return true;
+    }
+    return market.towns.some((town) => town === normalized);
+  });
+  if (exact) return exact;
+
+  return getWizardMarketByAddress(normalized);
+}
+
+
 export function getWizardMarketByAddress(address: string): WizardMarket | undefined {
   const addr = address.toLowerCase();
   const matches = WIZARD_MARKETS.flatMap((market) =>

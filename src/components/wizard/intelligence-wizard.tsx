@@ -16,6 +16,7 @@ import { BookingConfirmedStep } from './booking-confirmed-step';
 import { ResultsDashboardStep } from './results-dashboard-step';
 import { WizardData, RevenueProjection } from '@/types/wizard';
 import { submitWizardData, calculateRevenueIntelligence } from '@/app/actions/wizard-actions';
+import { getWizardMarketByTownQuery } from '@/data/wizard-markets';
 
 type FinalPhase = 'preview' | 'booking' | 'unlocked';
 
@@ -101,13 +102,33 @@ export function RevenueIntelligenceWizard() {
 
     useEffect(() => {
         const addressFromQuery = searchParams.get('address')?.trim();
-        if (!addressFromQuery) return;
+        const townFromQuery = searchParams.get('town')?.trim();
+        const marketFromTown = townFromQuery
+            ? getWizardMarketByTownQuery(townFromQuery)
+            : undefined;
+
+        if (!addressFromQuery && !marketFromTown) return;
 
         setWizardData(prev => {
-            if (prev.property.address?.trim()) return prev;
+            const nextAddress = prev.property.address?.trim()
+                ? prev.property.address
+                : addressFromQuery || prev.property.address;
+            const nextMarketId = prev.property.marketId || marketFromTown?.id;
+
+            if (
+                nextAddress === prev.property.address &&
+                nextMarketId === prev.property.marketId
+            ) {
+                return prev;
+            }
+
             return {
                 ...prev,
-                property: { ...prev.property, address: addressFromQuery },
+                property: {
+                    ...prev.property,
+                    address: nextAddress,
+                    ...(nextMarketId ? { marketId: nextMarketId } : {}),
+                },
             };
         });
     }, [searchParams]);
@@ -259,6 +280,7 @@ export function RevenueIntelligenceWizard() {
                                     qualification={wizardData.qualification}
                                     updateData={(d) => setWizardData(prev => ({ ...prev, property: { ...prev.property, ...d } }))}
                                     updateQualification={(d) => setWizardData(prev => ({ ...prev, qualification: { ...prev.qualification, ...d } }))}
+                                    skipAutoLocate={Boolean(searchParams.get('town')?.trim())}
                                 />
                             )}
                             {currentStep === 2 && (

@@ -2,16 +2,17 @@ import SiteShell from '@/components/layout/site-shell';
 import { ClientMarket } from '@/data/markets';
 import { TownHubContent } from '@/data/town-hubs';
 import { RevenueAuditForm } from '@/components/seo/revenue-audit-form';
+import { StrBlueprintCallout, wizardBlueprintHref } from '@/components/seo/str-blueprint-cta';
 import { Button } from '@/components/ui/button';
-import { CALENDLY_URL, SITE_PHONE } from '@/lib/site-config';
+import { SITE_PHONE } from '@/lib/site-config';
 import Link from 'next/link';
 import {
   ArrowLeft,
   Building2,
-  Calendar,
   MapPin,
   Phone,
   ShieldCheck,
+  Sparkles,
   TrendingUp,
 } from 'lucide-react';
 
@@ -40,14 +41,14 @@ export function TownHubView({ market, hub }: TownHubViewProps) {
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="#revenue-audit">
+            <Link href={wizardBlueprintHref(hub.name)}>
               <Button className="h-14 px-8 rounded-2xl bg-primary text-white font-black uppercase tracking-widest gap-2 shadow-xl shadow-primary/20 border-none">
-                Free revenue audit <TrendingUp className="w-5 h-5" />
+                Get Your Free STR Blueprint AI <Sparkles className="w-5 h-5" />
               </Button>
-            </a>
-            <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
+            </Link>
+            <a href="#revenue-audit">
               <Button variant="outline" className="h-14 px-8 rounded-2xl font-black uppercase tracking-widest gap-2 border-2">
-                Book a discovery call <Calendar className="w-5 h-5" />
+                Free revenue audit <TrendingUp className="w-5 h-5" />
               </Button>
             </a>
           </div>
@@ -74,6 +75,8 @@ export function TownHubView({ market, hub }: TownHubViewProps) {
           </div>
         </div>
       </section>
+
+      <StrBlueprintCallout town={hub.name} />
 
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-5xl">
