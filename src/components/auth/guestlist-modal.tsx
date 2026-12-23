@@ -8,6 +8,7 @@ import { useRouter } from 'next/navigation';
 import { signUpGuestMember, validatePromoCode } from '@/app/actions/guest-signup';
 import { SmsConsentCheckbox } from '@/components/legal/sms-consent-checkbox';
 import { phoneRequiresSmsConsent } from '@/lib/legal';
+import { SITE_PHONE } from '@/lib/site-config';
 
 interface GuestListModalProps {
     isOpen: boolean;
@@ -172,7 +173,7 @@ export default function GuestListModal({ isOpen, onClose }: GuestListModalProps)
                                                             <input
                                                                 type="tel"
                                                                 className="w-full bg-black/5 border-0 rounded-xl px-4 py-3.5 focus:ring-2 focus:ring-primary outline-none transition-all"
-                                                                placeholder="+1 (855) 303-4545"
+                                                                placeholder={SITE_PHONE.displayIntl}
                                                                 value={form.phone}
                                                                 onChange={(e) => setForm(f => ({ ...f, phone: e.target.value }))}
                                                             />

@@ -1,10 +1,12 @@
+import { SITE_PHONE } from '@/lib/site-config';
+
 /** Public contact and brand info for legal / SMS compliance pages */
 export const LEGAL_BRAND = {
   name: 'Suite Capacity',
   dba: 'Suite Capacity Property Management',
   website: 'https://www.suitecapacity.com',
   email: 'suitecapacity@gmail.com',
-  phoneTollFree: '(855) 303-4545',
+  phoneTollFree: SITE_PHONE.display,
   phoneOffice: '(732) 440-5222',
 } as const;
 

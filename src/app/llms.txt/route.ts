@@ -1,0 +1,67 @@
+import {
+  CALENDLY_URL,
+  SITE_DBA,
+  SITE_EMAIL,
+  SITE_PHONE,
+  SITE_URL,
+} from '@/lib/site-config';
+
+export function GET() {
+  const body = `# ${SITE_DBA}
+
+> ${SITE_DBA} is a Jersey Shore short-term rental management company. We help vacation-rental owners operate professionally, protect the property, and capture seasonal demand without running day-to-day hosting themselves.
+
+Suite Capacity (${SITE_URL.replace('https://', '')}) focuses on Jersey Shore short-term rental and Airbnb management for property owners. Local operations cover guest communication, dynamic pricing, cleaning and turnovers, inspections, maintenance coordination, and municipal compliance support.
+
+## Core services for property owners
+
+- Full-service short-term rental management
+- Listing creation and multi-channel distribution
+- Dynamic pricing and revenue strategy
+- Guest communication and issue resolution
+- Cleaning, turnover, and inspection oversight
+- Maintenance coordination
+- Local regulation and permit support
+- Owner reporting
+
+## Primary town hubs
+
+- Seaside Heights Airbnb management: ${SITE_URL}/seaside-heights-airbnb-management
+- Lavallette Airbnb management: ${SITE_URL}/lavallette-airbnb-management
+- Jersey Shore markets: ${SITE_URL}/markets
+- Seaside Park: ${SITE_URL}/seaside-park-airbnb-management
+- Ortley Beach: ${SITE_URL}/ortley-beach-airbnb-management
+- Mantoloking: ${SITE_URL}/mantoloking-airbnb-management
+- Bay Head: ${SITE_URL}/bay-head-airbnb-management
+- Point Pleasant: ${SITE_URL}/point-pleasant-airbnb-management
+- Ocean Gate: ${SITE_URL}/ocean-gate-airbnb-management
+
+## Contact
+
+- Website: ${SITE_URL}
+- Email: ${SITE_EMAIL}
+- Phone: ${SITE_PHONE.display}
+- Contact form: ${SITE_URL}/contact
+- Discovery call: ${CALENDLY_URL}
+
+## Key pages
+
+- Home: ${SITE_URL}/
+- Services: ${SITE_URL}/solutions
+- About: ${SITE_URL}/about
+- Properties: ${SITE_URL}/showcase
+- Free STR Blueprint: ${SITE_URL}/wizard
+
+## Optional
+
+- Sitemap: ${SITE_URL}/sitemap.xml
+- Privacy policy: ${SITE_URL}/privacy-policy
+`;
+
+  return new Response(body, {
+    headers: {
+      'Content-Type': 'text/plain; charset=utf-8',
+      'Cache-Control': 'public, max-age=3600',
+    },
+  });
+}

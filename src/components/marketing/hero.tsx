@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Phone } from 'lucide-react';
 import { CALENDLY_URL } from '@/lib/constants';
+import { SITE_PHONE } from '@/lib/site-config';
 
 const fadeInUp = {
     hidden: { opacity: 0, y: 20 },
@@ -88,7 +89,7 @@ export function Hero() {
                         className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4"
                     >
                         <a
-                            href="tel:+18334588777"
+                            href={SITE_PHONE.telHref}
                             className="w-full sm:w-auto"
                         >
                             <Button

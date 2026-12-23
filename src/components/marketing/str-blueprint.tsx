@@ -8,6 +8,7 @@ import { useSyncExternalStore } from 'react'
 import Autocomplete from 'react-google-autocomplete'
 import { Button } from '@/components/ui/button'
 import { CALENDLY_URL } from '@/lib/constants'
+import { SITE_PHONE } from '@/lib/site-config'
 
 const LAST_SEARCHED_ADDRESS_KEY = 'lastSearchedAddress'
 const LAST_SEARCHED_ADDRESS_EVENT = 'lastSearchedAddressChange'
@@ -82,7 +83,7 @@ export const STRBlueprint = () => {
                                 </Button>
                             </a>
                             
-                            <a href="tel:+18334588777" className="flex-1">
+                            <a href={SITE_PHONE.telHref} className="flex-1">
                                 <Button size="lg" variant="outline" className="w-full gap-2 h-14 rounded-2xl font-bold text-lg border-2 hover:bg-primary/5 transition-all">
                                     <Phone className="w-5 h-5" />
                                     Call Now

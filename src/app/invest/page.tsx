@@ -5,6 +5,7 @@ import { Rocket, ShieldCheck, Zap, BarChart3, Users, Settings, ArrowRight, Check
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { MapPin, Globe, Hotel } from 'lucide-react';
+import { SITE_PHONE } from '@/lib/site-config';
 
 export default function InvestPage() {
   return (
@@ -27,10 +28,10 @@ export default function InvestPage() {
             From buying your first property to investing in curated portfolios   Suite Capacity helps you launch, manage, and scale STR investments.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:+18553034545" className="w-full sm:w-auto">
+            <a href={SITE_PHONE.telHref} className="w-full sm:w-auto">
               <Button size="lg" variant="intelligence" className="w-full sm:w-auto h-auto min-h-[3.5rem] py-3 sm:py-0 px-4 sm:px-8 text-base sm:text-lg font-bold shadow-xl shadow-primary/20 flex items-center justify-center gap-2 sm:gap-3 hover:scale-105 transition-transform">
                 <Phone className="w-5 h-5 shrink-0" />
-                <span className="text-center">Call us today: <span className="whitespace-nowrap">+1 (855) 303-4545</span></span>
+                <span className="text-center">Call us today: <span className="whitespace-nowrap">{SITE_PHONE.displayIntl}</span></span>
               </Button>
             </a>
             <Link href="https://calendly.com/suitecapacity/consultation-and-discovery-call?month=2026-03">

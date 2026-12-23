@@ -1,0 +1,77 @@
+import {
+  CALENDLY_URL,
+  SITE_DBA,
+  SITE_EMAIL,
+  SITE_NAME,
+  SITE_PHONE,
+  SITE_URL,
+} from '@/lib/site-config';
+import { CURRENTLY_SERVING_MARKETS } from '@/data/jersey-shore-markets';
+
+export function localBusinessJsonLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'LocalBusiness',
+    '@id': `${SITE_URL}/#localbusiness`,
+    name: SITE_DBA,
+    alternateName: SITE_NAME,
+    url: SITE_URL,
+    logo: `${SITE_URL}/logo.png`,
+    image: `${SITE_URL}/logo.png`,
+    telephone: SITE_PHONE.e164,
+    email: SITE_EMAIL,
+    description:
+      'Suite Capacity Property Management is a Jersey Shore short-term rental management company helping property owners with listing, pricing, guest operations, cleaning, maintenance, and local compliance.',
+    areaServed: CURRENTLY_SERVING_MARKETS.map((market) => ({
+      '@type': 'City',
+      name: market.name,
+      containedInPlace: {
+        '@type': 'State',
+        name: 'New Jersey',
+      },
+    })),
+    address: {
+      '@type': 'PostalAddress',
+      addressRegion: 'NJ',
+      addressCountry: 'US',
+    },
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: SITE_PHONE.e164,
+      contactType: 'customer service',
+      areaServed: 'US',
+      availableLanguage: 'English',
+    },
+    knowsAbout: [
+      'Short-term rental management',
+      'Airbnb management',
+      'Jersey Shore vacation rentals',
+      'Seaside Heights Airbnb management',
+      'Lavallette Airbnb management',
+    ],
+    potentialAction: {
+      '@type': 'ReserveAction',
+      name: 'Book a consultation and discovery call',
+      target: CALENDLY_URL,
+    },
+  };
+}
+
+export function faqPageJsonLd(
+  faqs: { question: string; answer: string }[],
+  pageUrl: string,
+) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    url: pageUrl,
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  };
+}

@@ -13,6 +13,7 @@ import GuestListModal
     from '../auth/guestlist-modal';
 import { CURRENTLY_SERVING_MARKETS } from '@/data/jersey-shore-markets';
 import { blogPosts } from '@/content/blog-posts';
+import { SITE_PHONE } from '@/lib/site-config';
 
 const FOOTER_ACTIVE_MARKETS = CURRENTLY_SERVING_MARKETS.slice(0, 6);
 const FOOTER_FEATURED_BLOG = blogPosts[0];
@@ -190,7 +191,10 @@ export default function RootLayout({
                             <h4 className="font-semibold mb-4">Contact</h4>
                             <p className="text-sm text-secondary-foreground leading-relaxed">
                                 info@suitecapacity.com<br />
-                                +1 (855) 303-4545<br />
+                                <a href={SITE_PHONE.telHref} className="hover:underline">
+                                    {SITE_PHONE.displayIntl}
+                                </a>
+                                <br />
                                 Central Command Center
                             </p>
                             <Link href="/contact" className="inline-block text-sm font-semibold text-primary hover:underline">
