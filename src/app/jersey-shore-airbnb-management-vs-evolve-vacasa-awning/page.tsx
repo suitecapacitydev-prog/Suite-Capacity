@@ -79,6 +79,9 @@ export default function ComparisonPage() {
           <p className="text-lg text-black/60 font-medium leading-relaxed mb-10 text-center max-w-3xl mx-auto">
             National-platform descriptions are based on each company’s public materials. Confirm current plans directly with Evolve, Vacasa, and Awning.
           </p>
+          <p className="md:hidden text-sm text-black/50 font-semibold mb-3 text-center">
+            Swipe sideways to compare Evolve, Vacasa, and Awning.
+          </p>
           <div className="overflow-x-auto rounded-3xl border border-black/10 shadow-sm">
             <table className="min-w-[960px] w-full text-left text-sm">
               <thead className="bg-gray-50">

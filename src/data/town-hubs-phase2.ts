@@ -542,7 +542,7 @@ export const SEASIDE_PARK_HUB: TownHubContent = {
     },
     {
       title: 'Current-year application forms',
-      body: 'The Borough Code Enforcement page posts the current rental permit application and letter packet. The 2026 rental application used the same fee steps, two-week scheduling rule, and $50 reinspection fee. Always use the current-year form and confirm amounts with Code Enforcement before you file.',
+      body: 'The Borough Code Enforcement page posts the current rental permit application and letter packet. The current application keeps the same fee steps, the two-week scheduling rule, the $50 reinspection fee, and the liability insurance declaration-page requirement. Always use the current-year form and confirm amounts with Code Enforcement before you file.',
     },
   ],
   ordinanceDisclaimer:
@@ -561,12 +561,12 @@ export const SEASIDE_PARK_HUB: TownHubContent = {
       href: 'https://www.seasideparknj.org/departments/code_enforcement.php',
     },
     {
-      label: '2026 Rental Application',
-      href: 'https://www.seasideparknj.org/Documents/Departments/Code%20Enforcement/2026%20Rental%20Application.pdf',
-    },
-    {
       label: '2027 Rental Permit Application',
       href: 'https://www.seasideparknj.org/Documents/Departments/Code%20Enforcement/RENTAL%20PERMIT%202027.pdf',
+    },
+    {
+      label: '2027 Rental Permit Letter Packet',
+      href: 'https://www.seasideparknj.org/Documents/Departments/Code%20Enforcement/Rent%20Letter%202027.pdf',
     },
   ],
   seasonTitle: 'Peak summer, shoulder season, and winter care',
