@@ -28,13 +28,19 @@ Suite Capacity (${SITE_URL.replace('https://', '')}) focuses on Jersey Shore sho
 
 - Seaside Heights Airbnb management: ${SITE_URL}/seaside-heights-airbnb-management
 - Lavallette Airbnb management: ${SITE_URL}/lavallette-airbnb-management
+- Point Pleasant Beach Airbnb management: ${SITE_URL}/point-pleasant-airbnb-management
+- Toms River Airbnb management: ${SITE_URL}/toms-river-airbnb-management
+- Ortley Beach Airbnb management: ${SITE_URL}/ortley-beach-airbnb-management
+- Seaside Park Airbnb management: ${SITE_URL}/seaside-park-airbnb-management
 - Jersey Shore markets: ${SITE_URL}/markets
-- Seaside Park: ${SITE_URL}/seaside-park-airbnb-management
-- Ortley Beach: ${SITE_URL}/ortley-beach-airbnb-management
 - Mantoloking: ${SITE_URL}/mantoloking-airbnb-management
 - Bay Head: ${SITE_URL}/bay-head-airbnb-management
-- Point Pleasant: ${SITE_URL}/point-pleasant-airbnb-management
 - Ocean Gate: ${SITE_URL}/ocean-gate-airbnb-management
+
+## Owner guides
+
+- Jersey Shore short-term rental laws by town: ${SITE_URL}/jersey-shore-short-term-rental-laws
+- Local management vs Evolve, Vacasa, and Awning: ${SITE_URL}/jersey-shore-airbnb-management-vs-evolve-vacasa-awning
 
 ## Contact
 

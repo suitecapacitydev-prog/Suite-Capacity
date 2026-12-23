@@ -1,3 +1,6 @@
+import { townHubRelatedLinks } from '@/data/owner-resources';
+import { PHASE2_TOWN_HUBS } from '@/data/town-hubs-phase2';
+
 export interface TownFaq {
   question: string;
   answer: string;
@@ -8,10 +11,16 @@ export interface TownSource {
   href: string;
 }
 
+export interface TownRelatedLink {
+  label: string;
+  href: string;
+}
+
 export interface TownHubContent {
   slug: string;
   name: string;
   townValue: string;
+  relatedLinks?: TownRelatedLink[];
   heroEyebrow: string;
   heroTitle: string;
   heroHighlight: string;
@@ -37,6 +46,7 @@ export const SEASIDE_HEIGHTS_HUB: TownHubContent = {
   slug: 'seaside-heights-airbnb-management',
   name: 'Seaside Heights',
   townValue: 'Seaside Heights',
+  relatedLinks: townHubRelatedLinks('/seaside-heights-airbnb-management'),
   heroEyebrow: 'Seaside Heights Owner Hub',
   heroTitle: 'Short-term rental management built for',
   heroHighlight: 'Seaside Heights.',
@@ -188,6 +198,7 @@ export const LAVALLETTE_HUB: TownHubContent = {
   slug: 'lavallette-airbnb-management',
   name: 'Lavallette',
   townValue: 'Lavallette',
+  relatedLinks: townHubRelatedLinks('/lavallette-airbnb-management'),
   heroEyebrow: 'Lavallette Owner Hub',
   heroTitle: 'Vacation rental management for',
   heroHighlight: 'Lavallette owners.',
@@ -351,6 +362,7 @@ export const LAVALLETTE_HUB: TownHubContent = {
 export const TOWN_HUBS: Record<string, TownHubContent> = {
   [SEASIDE_HEIGHTS_HUB.slug]: SEASIDE_HEIGHTS_HUB,
   [LAVALLETTE_HUB.slug]: LAVALLETTE_HUB,
+  ...Object.fromEntries(PHASE2_TOWN_HUBS.map((hub) => [hub.slug, hub])),
 };
 
 export function getTownHubBySlug(slug: string): TownHubContent | undefined {
