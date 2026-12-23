@@ -48,6 +48,11 @@ export function localBusinessJsonLd() {
       'Jersey Shore vacation rentals',
       'Seaside Heights Airbnb management',
       'Lavallette Airbnb management',
+      'Point Pleasant Beach Airbnb management',
+      'Toms River Airbnb management',
+      'Ortley Beach Airbnb management',
+      'Seaside Park Airbnb management',
+      'Jersey Shore short-term rental laws',
     ],
     potentialAction: {
       '@type': 'ReserveAction',

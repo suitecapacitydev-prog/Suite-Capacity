@@ -73,8 +73,8 @@ export const CURRENTLY_SERVING_MARKETS: JerseyShoreMarketCard[] = [
     status: 'active',
   },
   {
-    name: 'Point Pleasant',
-    desc: 'Boardwalk and Manasquan Inlet market with year-round draw. Event-driven pricing and family-friendly guest vetting at scale.',
+    name: 'Point Pleasant Beach',
+    desc: 'Boardwalk and Manasquan Inlet market with a May 15 to September 30 seasonal window. License-aware operations and family-friendly guest vetting.',
     performance: '15.9%',
     stats: 'Active',
     icon: Waves,
@@ -90,6 +90,16 @@ export const CURRENTLY_SERVING_MARKETS: JerseyShoreMarketCard[] = [
     icon: Waves,
     href: '/ocean-gate-airbnb-management',
     image: 'https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-406894-eTGJCxKlIvoZVIQG1hGiqJSZkCspboGTLq0-5jdj9l4-68f8de4c4f809',
+    status: 'active',
+  },
+  {
+    name: 'Toms River',
+    desc: 'Mainland 30-day rentals and barrier island seasonal stays in Ortley Beach and Normandy Beach. Address-level calendar rules and Township inspection coordination.',
+    performance: 'Active',
+    stats: 'Active',
+    icon: Waves,
+    href: '/toms-river-airbnb-management',
+    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200',
     status: 'active',
   },
 ];

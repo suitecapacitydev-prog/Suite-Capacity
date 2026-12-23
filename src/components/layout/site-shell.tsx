@@ -262,6 +262,8 @@ export default function RootLayout({
                             <li><Link href="/showcase" className="hover:text-primary transition-colors">Property Portfolio</Link></li>
                             <li><Link href="/about" className="hover:text-primary transition-colors">About Us</Link></li>
                             <li><Link href="/case-studies" className="hover:text-primary transition-colors">Case Studies</Link></li>
+                            <li><Link href="/jersey-shore-short-term-rental-laws" className="hover:text-primary transition-colors">STR laws by town</Link></li>
+                            <li><Link href="/jersey-shore-airbnb-management-vs-evolve-vacasa-awning" className="hover:text-primary transition-colors">Local vs national management</Link></li>
                         </ul>
                     </div>
                 </div>

@@ -60,11 +60,19 @@ export const WIZARD_MARKETS: WizardMarket[] = [
   },
   {
     id: 'point-pleasant-airbnb-management',
-    name: 'Point Pleasant',
-    desc: 'Boardwalk and Manasquan Inlet market with year-round draw.',
+    name: 'Point Pleasant Beach',
+    desc: 'Boardwalk and Manasquan Inlet market with a seasonal summer window.',
     status: 'active',
     icon: Waves,
-    towns: ['point pleasant'],
+    towns: ['point pleasant beach', 'point pleasant'],
+  },
+  {
+    id: 'toms-river-airbnb-management',
+    name: 'Toms River',
+    desc: 'Mainland 30-day rentals and barrier island seasonal stays.',
+    status: 'active',
+    icon: Waves,
+    towns: ['toms river', 'normandy beach'],
   },
   {
     id: 'ocean-gate-airbnb-management',

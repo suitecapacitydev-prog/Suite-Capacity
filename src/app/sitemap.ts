@@ -27,6 +27,8 @@ const STATIC_PATHS = [
   '/privacy-policy',
   '/terms-of-service',
   '/sms-terms',
+  '/jersey-shore-short-term-rental-laws',
+  '/jersey-shore-airbnb-management-vs-evolve-vacasa-awning',
   '/platform',
   '/platform/central-brain',
   '/platform/deployment',
@@ -57,9 +59,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       });
     }
     for (const sub of market.subMarkets ?? []) {
-      const isPriorityTown =
-        sub.slug === 'seaside-heights-airbnb-management' ||
-        sub.slug === 'lavallette-airbnb-management';
+      const isPriorityTown = [
+        'seaside-heights-airbnb-management',
+        'lavallette-airbnb-management',
+        'point-pleasant-airbnb-management',
+        'toms-river-airbnb-management',
+        'ortley-beach-airbnb-management',
+        'seaside-park-airbnb-management',
+      ].includes(sub.slug);
       entries.push({
         url: `${SITE_URL}/${sub.slug}`,
         lastModified,

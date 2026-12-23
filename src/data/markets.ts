@@ -81,7 +81,7 @@ export const MARKETS: Market[] = [
     color: 'text-blue-500 bg-blue-500/10',
     towns: [
       'seaside heights', 'seaside park', 'lavallette', 'ortley beach',
-      'point pleasant', 'mantoloking', 'bay head', 'manasquan',
+      'toms river', 'normandy beach', 'point pleasant', 'mantoloking', 'bay head', 'manasquan',
       'belmar', 'spring lake', 'sea girt', 'bradley beach',
       'ocean grove', 'asbury park', 'long branch', 'wildwood', 'cape may'
     ],
@@ -144,6 +144,12 @@ export const MARKETS: Market[] = [
         demandExplanation: 'Ortley Beach draws loyal repeat guests who prefer a quieter alternative to neighboring boardwalk towns. Strong weekly summer demand and growing shoulder-season bookings reward owners who maintain premium standards year-round.'
       },
       {
+        slug: 'toms-river-airbnb-management',
+        name: 'Toms River',
+        intro: 'Toms River rental management starts with the address. Mainland homes follow a 30-day minimum year-round. Barrier island neighborhoods such as Ortley Beach and Normandy Beach can host seasonal stays from April 1 through November 30.',
+        demandExplanation: 'Toms River covers both mainland mid-term demand and barrier island family vacation demand. The operating plan has to match the Township calendar that applies to the parcel, plus registration, inspection, and insurance filing.'
+      },
+      {
         slug: 'mantoloking-airbnb-management',
         name: 'Mantoloking',
         intro: 'Protect and grow your Mantoloking investment with white-glove STR management on one of the Shore\'s most exclusive barrier islands. Bay-to-ocean positioning commands premium nightly rates.',
@@ -157,9 +163,9 @@ export const MARKETS: Market[] = [
       },
       {
         slug: 'point-pleasant-airbnb-management',
-        name: 'Point Pleasant',
-        intro: 'Maximize yield on your Point Pleasant Beach or Point Pleasant Borough rental with event-driven pricing and local ops. Boardwalk traffic and inlet fishing culture fuel year-round STR demand.',
-        demandExplanation: 'Point Pleasant benefits from Jenkinson\'s boardwalk draw, inlet events, and a broader seasonal calendar than pure barrier-island towns. Dynamic pricing around holidays and fishing tournaments captures revenue others leave on the table.'
+        name: 'Point Pleasant Beach',
+        intro: 'Point Pleasant Beach rental management built around Borough duration rules, the rental license, and a boardwalk-and-inlet guest mix. Seasonal stays of seven days or more are permitted from May 15 through September 30.',
+        demandExplanation: 'Point Pleasant Beach draws summer beach and boardwalk guests, then shifts to stays of one month or longer from October 1 through May 14. The operating plan has to follow those dates, the rental certificate of occupancy, and local inspection timing.'
       },
       {
         slug: 'ocean-gate-airbnb-management',

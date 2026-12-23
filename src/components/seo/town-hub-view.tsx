@@ -193,6 +193,28 @@ export function TownHubView({ market, hub }: TownHubViewProps) {
         </div>
       </section>
 
+      {hub.relatedLinks && hub.relatedLinks.length > 0 && (
+        <section className="py-20 bg-white border-t border-black/5">
+          <div className="container mx-auto px-6 max-w-5xl">
+            <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-4 text-center">
+              Related owner resources
+            </h2>
+            <p className="text-lg text-black/60 font-medium leading-relaxed mb-10 text-center">
+              Compare nearby Jersey Shore town rules, review the ordinance guide, and see how local full-service management differs from national platforms.
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+              {hub.relatedLinks.map((link) => (
+                <Link key={link.href} href={link.href}>
+                  <div className="p-5 rounded-2xl bg-gray-50 border border-black/5 hover:border-primary/20 hover:shadow-lg transition-all">
+                    <span className="font-bold text-black/80">{link.label}</span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="py-20 border-t border-black/5 bg-gray-50">
         <div className="container mx-auto px-6 max-w-5xl">
           <div className="flex flex-col md:flex-row justify-between items-center mb-10 gap-4">
