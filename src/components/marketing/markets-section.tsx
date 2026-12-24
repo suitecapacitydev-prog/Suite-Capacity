@@ -11,13 +11,16 @@ const currentlyServing = [
     'Bay Head',
     'Point Pleasant',
     'Ocean Gate',
+    'Long Beach Island',
+    'Beach Haven',
+    'Asbury Park',
+    'Belmar',
+    'Wildwood',
+    'Ocean City',
 ];
 
 const comingSoon = [
-    'Belmar',
-    'Asbury Park',
-    'Wildwood & Cape May',
-    'Long Beach Island & Beach Haven',
+    'Cape May',
 ];
 
 export function MarketsSection() {

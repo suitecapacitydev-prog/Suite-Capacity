@@ -6,6 +6,20 @@ const nextConfig: NextConfig = {
       bodySizeLimit: 10 * 1024 * 1024, // 10 MB
     },
   },
+  async redirects() {
+    return [
+      {
+        source: '/long-beach-island-beach-haven-airbnb-management',
+        destination: '/long-beach-island-airbnb-management',
+        permanent: true,
+      },
+      {
+        source: '/wildwood-cape-may-airbnb-management',
+        destination: '/wildwood-airbnb-management',
+        permanent: true,
+      },
+    ];
+  },
   images: {
     remotePatterns: [
       {

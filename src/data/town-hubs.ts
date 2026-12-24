@@ -1,5 +1,6 @@
 import { townHubRelatedLinks } from '@/data/owner-resources';
 import { PHASE2_TOWN_HUBS } from '@/data/town-hubs-phase2';
+import { PHASE4_TOWN_HUBS } from '@/data/town-hubs-phase4';
 
 export interface TownFaq {
   question: string;
@@ -363,6 +364,7 @@ export const TOWN_HUBS: Record<string, TownHubContent> = {
   [SEASIDE_HEIGHTS_HUB.slug]: SEASIDE_HEIGHTS_HUB,
   [LAVALLETTE_HUB.slug]: LAVALLETTE_HUB,
   ...Object.fromEntries(PHASE2_TOWN_HUBS.map((hub) => [hub.slug, hub])),
+  ...Object.fromEntries(PHASE4_TOWN_HUBS.map((hub) => [hub.slug, hub])),
 };
 
 export function getTownHubBySlug(slug: string): TownHubContent | undefined {

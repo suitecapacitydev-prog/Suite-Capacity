@@ -83,7 +83,9 @@ export const MARKETS: Market[] = [
       'seaside heights', 'seaside park', 'lavallette', 'ortley beach',
       'toms river', 'normandy beach', 'point pleasant', 'mantoloking', 'bay head', 'manasquan',
       'belmar', 'spring lake', 'sea girt', 'bradley beach',
-      'ocean grove', 'asbury park', 'long branch', 'wildwood', 'cape may'
+      'ocean grove', 'asbury park', 'long branch', 'wildwood', 'cape may',
+      'long beach island', 'beach haven', 'ocean city', 'north wildwood',
+      'wildwood crest', 'west wildwood'
     ],
     multiplier: 1.35,
     heroTitle: 'Mastering the',
@@ -176,26 +178,38 @@ export const MARKETS: Market[] = [
       {
         slug: 'belmar-airbnb-management',
         name: 'Belmar',
-        intro: 'Belmar STR management is coming soon to Suite Capacity. Classic Monmouth County beach town demand, strong weekend traffic, and walkable downtown dining make this a high-opportunity market.',
-        demandExplanation: 'Belmar sees intense Memorial Day through Labor Day weekend demand with a loyal regional guest base. Our expanding Monmouth County operations will deploy dynamic pricing and local maintenance teams to capture peak summer yield.'
+        intro: 'Belmar rental management built around the Summer Rental License, Special License short-term stays, and a Monmouth County beach, marina, and weekend market.',
+        demandExplanation: 'Belmar draws summer beach weeks and weekend demand from the Shore and New York-area visitors. The operating plan has to follow the Housing inspection, PM-405 occupancy, and SDL Portal license filing.'
       },
       {
         slug: 'asbury-park-airbnb-management',
         name: 'Asbury Park',
-        intro: 'Asbury Park Airbnb management is launching soon. Revitalized boardwalk energy, live music, and a growing remote-work guest segment create a distinct STR demand profile.',
-        demandExplanation: 'Asbury Park combines seasonal beach demand with event-driven spikes from concerts and festivals. Properties near the boardwalk and downtown command premium rates when paired with responsive guest service and event-calendar pricing.'
+        intro: 'Asbury Park rental management that follows the City owner-occupied short-term rental rule. Qualifying principal residences can pursue a permitted STR. Non-owner-occupied homes should plan around stays of 31 days or longer.',
+        demandExplanation: 'Asbury Park combines beach, downtown, and event demand with a strict owner-occupied STR ordinance. The operating plan depends on whether the property is a qualifying principal residence or a 31-day furnished stay.'
       },
       {
-        slug: 'wildwood-cape-may-airbnb-management',
-        name: 'Wildwood & Cape May',
-        intro: 'Wildwood and Cape May STR management is expanding soon. From Wildwood\'s iconic boardwalk peaks to Cape May\'s Victorian elegance, we are building dual-market seasonal expertise.',
-        demandExplanation: 'Southern Shore demand spans high-volume Wildwood summer weeks and Cape May\'s premium boutique season. A tailored strategy for each sub-market maximizes revenue across distinct guest demographics and stay patterns.'
+        slug: 'wildwood-airbnb-management',
+        name: 'Wildwood',
+        intro: 'Wildwood rental management for the City of Wildwood boardwalk and free-beach family market. Wildwood Island spans four municipalities, each with its own rental licensing.',
+        demandExplanation: 'Wildwood draws family summer weeks around the boardwalk and free beach. City of Wildwood homes need an annual inspection, Rental Permit, tenant register, and Cape May County contact person.'
       },
       {
-        slug: 'long-beach-island-beach-haven-airbnb-management',
-        name: 'Long Beach Island & Beach Haven',
-        intro: 'Long Beach Island and Beach Haven management is coming soon. Eighteen miles of barrier-island rentals with a family-first Beach Haven hub demand hurricane-ready, full-season operations.',
-        demandExplanation: 'LBI draws multi-generational families for full-week and full-season stays, with Beach Haven as the social and commercial center. Storm preparedness, linen logistics, and summer-long occupancy management are critical to protecting owner returns.'
+        slug: 'long-beach-island-airbnb-management',
+        name: 'Long Beach Island',
+        intro: 'Long Beach Island rental management for an Ocean County barrier island with six municipalities. Long Beach Township is the largest jurisdiction and keeps its own registration and insurance filings.',
+        demandExplanation: 'LBI draws family beach weeks across Barnegat Light, Harvey Cedars, Surf City, Ship Bottom, Long Beach Township, and Beach Haven. The operating plan starts with the town that governs the address.'
+      },
+      {
+        slug: 'beach-haven-airbnb-management',
+        name: 'Beach Haven',
+        intro: 'Beach Haven rental management for the walkable historic Queen City district on Long Beach Island, with Borough registration due before May 31 for seasonal rentals.',
+        demandExplanation: 'Beach Haven draws families who want the beach, bay, and a walkable downtown. Borough Chapter 155 registration, fire inspection, and occupancy posting sit inside the operating plan.'
+      },
+      {
+        slug: 'ocean-city-airbnb-management',
+        name: 'Ocean City',
+        intro: 'Ocean City rental management for America’s Greatest Family Resort, with multi-generational weekly summer demand and annual Mercantile License / Rental Registration.',
+        demandExplanation: 'Ocean City draws family summer weeks and shoulder-season stays. Owners need annual rental registration, liability insurance filing, and smoke and carbon monoxide certification for one- and two-family rentals.'
       }
     ]
   },

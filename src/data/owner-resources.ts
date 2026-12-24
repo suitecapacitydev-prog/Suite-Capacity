@@ -19,6 +19,12 @@ export const COVERED_TOWN_HUBS = [
   { name: 'Toms River', href: '/toms-river-airbnb-management' },
   { name: 'Ortley Beach', href: '/ortley-beach-airbnb-management' },
   { name: 'Seaside Park', href: '/seaside-park-airbnb-management' },
+  { name: 'Long Beach Island', href: '/long-beach-island-airbnb-management' },
+  { name: 'Beach Haven', href: '/beach-haven-airbnb-management' },
+  { name: 'Asbury Park', href: '/asbury-park-airbnb-management' },
+  { name: 'Belmar', href: '/belmar-airbnb-management' },
+  { name: 'Wildwood', href: '/wildwood-airbnb-management' },
+  { name: 'Ocean City', href: '/ocean-city-airbnb-management' },
 ] as const;
 
 export function townHubRelatedLinks(currentHref: string) {
