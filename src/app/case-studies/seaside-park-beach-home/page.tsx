@@ -22,7 +22,7 @@ import { Phone, Sparkles, TrendingUp } from 'lucide-react';
 const HEADLINE =
   'From ~$15,000 Self-Managed to $78,953 Gross Booking Volume in Seaside Park';
 const DESCRIPTION =
-  'Verified 2026 Hostaway results for 1112 NE Central Ave in Seaside Park: $78,952.61 gross booking volume after an owner-reported ~$15,000 self-managed 2025 baseline.';
+  'Verified 2026 Hostaway results for a single-family 3-bedroom beach home in Seaside Park, NJ: $78,952.61 gross booking volume after an owner-reported ~$15,000 self-managed 2025 baseline.';
 
 export const metadata: Metadata = {
   title: `${HEADLINE} | Suite Capacity`,
@@ -57,7 +57,7 @@ export default function SeasideParkCaseStudyPage() {
           breadcrumbJsonLd([
             { name: 'Home', path: '/' },
             { name: 'Case Studies', path: CASE_STUDIES_PATH },
-            { name: '1112 NE Central, Seaside Park', path: SEASIDE_PARK_CASE_STUDY_PATH },
+            { name: '3-Bedroom Seaside Park Beach Home', path: SEASIDE_PARK_CASE_STUDY_PATH },
           ]),
         ]}
       />
@@ -83,7 +83,7 @@ export default function SeasideParkCaseStudyPage() {
             {HEADLINE}
           </h1>
           <p className="text-xl text-black/60 font-medium mb-10 leading-relaxed">
-            1112 NE Central Ave, Seaside Park, NJ 08752 is a 3-bedroom, 2.5-bath beach home one block from the beach, with a deck, Peloton, off-street parking, and 6 beach passes. Suite Capacity took over full-service management at the beginning of 2026.
+            This is a single-family 3-bedroom beach home in Seaside Park, NJ. Suite Capacity took over full-service management at the beginning of 2026.
           </p>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-8">
             <Link href={wizardBlueprintHref('Seaside Park')}>
@@ -108,7 +108,7 @@ export default function SeasideParkCaseStudyPage() {
           <div className="aspect-[21/9] rounded-3xl overflow-hidden shadow-xl border border-black/5">
             <img
               src={SEASIDE_PARK_CASE_STUDY_IMAGE}
-              alt="3-bedroom Seaside Park beach home at 1112 NE Central Ave"
+              alt="Single-family 3-bedroom beach home in Seaside Park, NJ"
               className="w-full h-full object-cover"
             />
           </div>
@@ -132,7 +132,7 @@ export default function SeasideParkCaseStudyPage() {
         <div className="container mx-auto px-6 max-w-4xl space-y-6 text-lg text-black/70 font-medium leading-relaxed">
           <h2 className="text-3xl md:text-4xl font-black tracking-tight text-black mb-4">The property</h2>
           <p>
-            The home sits at 1112 NE Central Ave, Seaside Park, NJ 08752. It is a 3-bedroom, 2.5-bath beach house one block from the beach. Guest-facing features include a deck, a Peloton, off-street parking, and 6 beach passes.
+            This case study covers a single-family 3-bedroom beach home in Seaside Park, NJ.
           </p>
         </div>
       </section>
@@ -188,7 +188,7 @@ export default function SeasideParkCaseStudyPage() {
             <div className="p-7 rounded-2xl bg-white border border-black/5">
               <h3 className="text-lg font-black mb-2 text-black">Bookings, nights, occupancy, and rate</h3>
               <p>
-                34 confirmed bookings (33 paid + 1 direct stay recorded at $0). 205 nights booked (198 paid). Calendar 2026 occupancy was 57.5% (210 of 365 nights, including 5 nights of a December 19, 2025 arrival). Average gross nightly rate was $398.75, calculated as gross booking volume ÷ 198 paid nights.
+                34 confirmed bookings (33 paid + 1 direct stay recorded at $0). 205 nights booked (198 paid). Calendar 2026 occupancy was 57.5% (210 of 365 nights). Average gross nightly rate was $398.75, calculated as gross booking volume ÷ 198 paid nights.
               </p>
             </div>
             <div className="p-7 rounded-2xl bg-white border border-black/5">
@@ -211,7 +211,7 @@ export default function SeasideParkCaseStudyPage() {
             Monthly gross booking volume
           </h2>
           <p className="text-lg text-black/60 font-medium leading-relaxed mb-10 text-center max-w-3xl mx-auto">
-            Monthly figures are prorated by nights stayed. The calendar-year total of those monthly amounts is $80,046.22. December was driven by a 58-night November 1–December 29 stay at $19,026.48.
+            Monthly figures are prorated by nights stayed. The calendar-year total of those monthly amounts is $80,046.22.
           </p>
           <MonthlyRevenueBars
             rows={SEASIDE_PARK_MONTHLY}

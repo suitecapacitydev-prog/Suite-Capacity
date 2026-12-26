@@ -1,9 +1,8 @@
 export const CASE_STUDIES_PATH = '/case-studies';
-export const SEASIDE_PARK_CASE_STUDY_PATH = '/case-studies/1112-ne-central-seaside-park';
+export const SEASIDE_PARK_CASE_STUDY_PATH = '/case-studies/seaside-park-beach-home';
 export const BOUTIQUE_HOTEL_CASE_STUDY_PATH = '/case-studies/jersey-shore-stay-boutique-hotel';
 
-export const SEASIDE_PARK_CASE_STUDY_IMAGE =
-  'https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-Mgt5-MCIPyPn--WqqS05s805zPkmE8vFyjSfxLPWnSWA-691e1c23703b8';
+export const SEASIDE_PARK_CASE_STUDY_IMAGE = '/images/case-studies/seaside-park-beach-home.jpg';
 
 export const BOUTIQUE_HOTEL_CASE_STUDY_IMAGE = '/images/jersey-shore-hotel.png';
 
@@ -24,12 +23,12 @@ export const CASE_STUDY_CARDS: CaseStudyCard[] = [
     href: SEASIDE_PARK_CASE_STUDY_PATH,
     badge: 'Single-Family Beach Home',
     town: 'Seaside Park',
-    propertyName: '1112 NE Central Ave',
+    propertyName: '3-Bedroom Seaside Park Beach Home',
     title: 'From ~$15,000 Self-Managed to $78,953 Gross Booking Volume in Seaside Park',
     summary:
-      'A 3-bedroom, 2.5-bath beach home at 1112 NE Central Ave. The owner reported ~$15,000 in 2025 self-managed gross booking volume. Confirmed 2026 Hostaway arrivals produced $78,952.61 in gross booking volume.',
+      'A single-family 3-bedroom beach home in Seaside Park, NJ. The owner reported ~$15,000 in 2025 self-managed gross booking volume. Confirmed 2026 Hostaway arrivals produced $78,952.61 in gross booking volume.',
     image: SEASIDE_PARK_CASE_STUDY_IMAGE,
-    imageAlt: '3-bedroom Seaside Park beach home at 1112 NE Central Ave',
+    imageAlt: 'Single-family 3-bedroom beach home in Seaside Park, NJ',
     metrics: [
       { value: '$78,952.61', label: '2026 gross booking volume' },
       { value: '34', label: 'Confirmed bookings' },
@@ -97,7 +96,7 @@ export const SEASIDE_PARK_REVIEWS = [
   },
   {
     quote:
-      "Everything Was great. Just what we needed for my son's wedding event. The host was attentive and answered questions quickly. Excellent experience",
+      'Everything Was great. The host was attentive and answered questions quickly. Excellent experience',
     source: 'Vrbo guest review, September 2026',
   },
   {

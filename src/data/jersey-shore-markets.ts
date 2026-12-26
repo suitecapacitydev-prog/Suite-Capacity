@@ -29,7 +29,7 @@ export const CURRENTLY_SERVING_MARKETS: JerseyShoreMarketCard[] = [
     stats: 'Active',
     icon: Waves,
     href: '/seaside-park-airbnb-management',
-    image: 'https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-Mgt5-MCIPyPn--WqqS05s805zPkmE8vFyjSfxLPWnSWA-691e1c23703b8',
+    image: '/images/case-studies/seaside-park-beach-home.jpg',
     status: 'active',
   },
   {
@@ -49,7 +49,7 @@ export const CURRENTLY_SERVING_MARKETS: JerseyShoreMarketCard[] = [
     stats: 'Active',
     icon: Waves,
     href: '/ortley-beach-airbnb-management',
-    image: 'https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-nrfFbd8GSRAPFIGiv471xXXNxxSENuhIDIwRjVUtLLM-691e1c2fad37e',
+    image: '/images/beach-house.png',
     status: 'active',
   },
   {

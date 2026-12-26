@@ -20,7 +20,7 @@ const STATIC_PATHS = [
   '/markets/smoky-mountains',
   '/blog',
   '/case-studies',
-  '/case-studies/1112-ne-central-seaside-park',
+  '/case-studies/seaside-park-beach-home',
   '/case-studies/jersey-shore-stay-boutique-hotel',
   '/wizard',
   '/guest-list',

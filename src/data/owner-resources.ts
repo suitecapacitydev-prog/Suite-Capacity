@@ -1,7 +1,7 @@
 export const STR_LAWS_PATH = '/jersey-shore-short-term-rental-laws';
 export const COMPARISON_PATH = '/jersey-shore-airbnb-management-vs-evolve-vacasa-awning';
 export const CASE_STUDIES_PATH = '/case-studies';
-export const SEASIDE_PARK_CASE_STUDY_PATH = '/case-studies/1112-ne-central-seaside-park';
+export const SEASIDE_PARK_CASE_STUDY_PATH = '/case-studies/seaside-park-beach-home';
 export const BOUTIQUE_HOTEL_CASE_STUDY_PATH = '/case-studies/jersey-shore-stay-boutique-hotel';
 
 export const OWNER_RESOURCE_LINKS = [
@@ -39,7 +39,7 @@ export function townHubRelatedLinks(currentHref: string) {
     currentHref === '/seaside-park-airbnb-management'
       ? [
           {
-            label: 'Seaside Park case study: 1112 NE Central',
+            label: 'Seaside Park case study: 3-bedroom beach home',
             href: SEASIDE_PARK_CASE_STUDY_PATH,
           },
         ]
