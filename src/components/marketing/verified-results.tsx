@@ -43,10 +43,10 @@ export function VerifiedResults() {
                   </p>
                   <h3 className="text-2xl font-black tracking-tight mb-3">{study.title}</h3>
                   <p className="text-black/65 leading-relaxed mb-6">{study.summary}</p>
-                  <div className="grid grid-cols-3 gap-3 mb-6">
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
                     {study.metrics.map((metric) => (
                       <div key={metric.label} className="rounded-2xl bg-white border border-black/5 p-3">
-                        <p className="font-black text-primary text-sm md:text-base">{metric.value}</p>
+                        <p className="font-black text-primary text-base">{metric.value}</p>
                         <p className="text-[11px] text-black/50 font-semibold leading-snug mt-1">{metric.label}</p>
                       </div>
                     ))}
