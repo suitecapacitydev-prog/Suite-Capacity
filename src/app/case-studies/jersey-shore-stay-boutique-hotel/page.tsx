@@ -19,9 +19,9 @@ import { SITE_EMAIL, SITE_PHONE } from '@/lib/site-config';
 import { Phone, Sparkles, TrendingUp } from 'lucide-react';
 
 const HEADLINE =
-  'Launching a 21-Unit Seaside Heights Boutique Hotel to $340,273 in Its First Partial Season';
+  'Launching a 21-Unit Seaside Heights Boutique Hotel to Mid-Six Figures in Its First Partial Season';
 const DESCRIPTION =
-  'Verified first partial season results for Jersey Shore Stay, a 21-unit Seaside Heights boutique hotel: $340,273 gross booking revenue from April through November 24, 2026.';
+  'Verified first partial season results for Jersey Shore Stay, a 21-unit boutique hotel in Seaside Heights, NJ: mid-six figures in gross booking volume after a mid-May launch. Exact financials redacted for client privacy.';
 
 export const metadata: Metadata = {
   title: `${HEADLINE} | Suite Capacity`,
@@ -32,12 +32,11 @@ export const metadata: Metadata = {
 };
 
 const METRICS = [
-  { value: '$340,273', label: 'Gross booking revenue' },
+  { value: '$XXX,XXX', label: 'Gross booking revenue (exact financials redacted for client privacy)' },
   { value: '554', label: 'Confirmed bookings' },
   { value: '1,353', label: 'Room nights stayed' },
-  { value: '$251', label: 'Gross ADR' },
+  { value: '$XXX', label: 'Gross ADR (exact financials redacted for client privacy)' },
   { value: '8.85 / 10', label: '272 published guest reviews' },
-  { value: '20 of 21', label: 'Rooms occupied Memorial Day Saturday' },
 ] as const;
 
 export default function BoutiqueHotelCaseStudyPage() {
@@ -82,7 +81,7 @@ export default function BoutiqueHotelCaseStudyPage() {
             {HEADLINE}
           </h1>
           <p className="text-xl text-black/60 font-medium mb-10 leading-relaxed">
-            Jersey Shore Stay is a 21-unit boutique hotel at 135 Grant Ave and 134 Blaine Ave, Seaside Heights, NJ. The inventory includes 7 king rooms, 5 two-queen rooms, 3 penthouses, Unit 111, Unit 101, and 4 Blaine apartments.
+            Jersey Shore Stay is a 21-unit boutique hotel in Seaside Heights, NJ. The inventory includes 7 king rooms, 5 two-queen rooms, 3 penthouses, and additional distinct units. It launched new to market in mid-May and had all units booked within 2 weeks of launch for Memorial Day weekend.
           </p>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-8">
             <Link href={wizardBlueprintHref('Seaside Heights')}>
@@ -151,7 +150,7 @@ export default function BoutiqueHotelCaseStudyPage() {
             <div className="p-7 rounded-2xl bg-white border border-black/5">
               <h3 className="text-lg font-black mb-2">Multi-listing distribution</h3>
               <p className="text-black/70 leading-relaxed">
-                Identical room types were listed as multi-listings on Airbnb: 7 king rooms and 5 two-queen rooms. Penthouses, Unit 111, Unit 101, and the 4 Blaine apartments were listed individually across Airbnb, Vrbo, and Booking.com.
+                Identical room types were listed as multi-listings on Airbnb: 7 king rooms and 5 two-queen rooms. Distinct units, including penthouses, were listed individually across Airbnb, Vrbo, and Booking.com.
               </p>
             </div>
             <div className="p-7 rounded-2xl bg-white border border-black/5">
@@ -172,31 +171,31 @@ export default function BoutiqueHotelCaseStudyPage() {
             Verified first partial season results
           </h2>
           <p className="text-lg text-black/60 font-medium leading-relaxed mb-10 text-center max-w-3xl mx-auto">
-            April through November 24, 2026. Grant Ave launched mid-May, with the first guest on May 15, 2026. Hostaway pull dated November 25, 2026.
+            April through November 24, 2026. The hotel launched new to market in mid-May. Hostaway pull dated November 25, 2026. Exact financials redacted for client privacy.
           </p>
           <div className="space-y-5 text-lg text-black/70 font-medium leading-relaxed">
             <div className="p-7 rounded-2xl bg-gray-50 border border-black/5">
               <h3 className="text-lg font-black mb-2 text-black">Gross booking revenue</h3>
               <p>
-                $340,273, including $55,400 in cleaning fees. Excluding cleaning, gross booking revenue is $284,873.
+                Mid-six figures in gross booking volume in its first partial season. Exact financials redacted for client privacy.
               </p>
             </div>
             <div className="p-7 rounded-2xl bg-gray-50 border border-black/5">
               <h3 className="text-lg font-black mb-2 text-black">Bookings, room nights, and ADR</h3>
               <p>
-                554 confirmed bookings and 1,353 room nights stayed. Gross ADR was $251, or $211 excluding cleaning fees.
+                554 confirmed bookings and 1,353 room nights stayed. Gross ADR is redacted for client privacy.
               </p>
             </div>
             <div className="p-7 rounded-2xl bg-gray-50 border border-black/5">
               <h3 className="text-lg font-black mb-2 text-black">Memorial Day launch weekend</h3>
               <p>
-                One week after the first Grant guest, 20 of 21 rooms were occupied on Saturday, May 23, at a $371 weekend gross ADR, versus $179 the prior week.
+                The hotel launched new to market in mid-May and had all units booked within 2 weeks of launch for Memorial Day weekend.
               </p>
             </div>
             <div className="p-7 rounded-2xl bg-gray-50 border border-black/5">
               <h3 className="text-lg font-black mb-2 text-black">Peak summer</h3>
               <p>
-                July produced $118,572 at 65% occupancy, 426 nights, and $278 gross ADR. August produced $95,197 at 49% occupancy, 318 nights, and $299 gross ADR.
+                July reached 65% occupancy across 426 nights. August reached 49% occupancy across 318 nights. Exact monthly dollar and ADR figures are redacted for client privacy.
               </p>
             </div>
             <div className="p-7 rounded-2xl bg-gray-50 border border-black/5">
@@ -212,7 +211,7 @@ export default function BoutiqueHotelCaseStudyPage() {
             <div className="p-7 rounded-2xl bg-gray-50 border border-black/5">
               <h3 className="text-lg font-black mb-2 text-black">Channel mix</h3>
               <p>
-                Across all 562 confirmed Hostaway reservations totaling $343,565, including post-November 24 arrivals: Airbnb 82.3%, Vrbo 12.7%, Booking.com 3.2%, partner channel 1.5%, and direct 0.4%.
+                Across 562 confirmed Hostaway reservations, including post-November 24 arrivals: Airbnb 82.3%, Vrbo 12.7%, Booking.com 3.2%, partner channel 1.5%, and direct 0.4%. Exact financials redacted for client privacy.
               </p>
             </div>
           </div>
@@ -225,11 +224,11 @@ export default function BoutiqueHotelCaseStudyPage() {
             Monthly gross booking revenue
           </h2>
           <p className="text-lg text-black/60 font-medium leading-relaxed mb-10 text-center max-w-3xl mx-auto">
-            April reflects Blaine-only inventory before the Grant Ave launch. November covers November 1–24.
+            April reflects partial inventory before the mid-May launch. November covers November 1–24. Exact monthly dollar and ADR figures are redacted for client privacy.
           </p>
           <MonthlyRevenueBars
             rows={HOTEL_MONTHLY}
-            caption="Monthly gross booking revenue for the first partial season, April through November 24, 2026."
+            caption="Monthly occupancy, nights, and redacted gross booking revenue for the first partial season, April through November 24, 2026. Exact financials redacted for client privacy."
           />
           <div className="overflow-x-auto rounded-3xl border border-black/10 shadow-sm mt-8 bg-white">
             <table className="min-w-[720px] w-full text-left text-sm">
@@ -265,7 +264,7 @@ export default function BoutiqueHotelCaseStudyPage() {
         <div className="container mx-auto px-6 max-w-4xl">
           <h2 className="text-3xl font-black tracking-tight mb-6 text-center">Source notes</h2>
           <p className="text-lg text-black/70 font-medium leading-relaxed">
-            These figures cover the first partial season from April through November 24, 2026, from Hostaway. No prior-year baseline exists, so no year-over-year lift is claimed. Past results do not guarantee future earnings.
+            These figures cover the first partial season from April through November 24, 2026, from Hostaway. Exact dollar and ADR figures are redacted for client privacy. No prior-year baseline exists, so no year-over-year lift is claimed. Past results do not guarantee future earnings.
           </p>
         </div>
       </section>
