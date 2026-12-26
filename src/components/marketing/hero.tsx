@@ -151,7 +151,7 @@ export function Hero() {
                                             className="flex flex-col items-center justify-center text-center py-4 first:pt-0 last:pb-0 sm:py-0 sm:px-4 rounded-xl hover:bg-primary/5 transition-colors group"
                                         >
                                             {content}
-                                            <span className="mt-2 inline-flex items-center justify-center gap-1 text-[11px] md:text-xs font-black uppercase tracking-widest text-primary text-center leading-snug">
+                                            <span className="mt-2 inline-flex items-center justify-center gap-1 text-xs font-black text-primary text-center leading-snug">
                                                 See our verified case studies
                                                 <ArrowRight className="w-3.5 h-3.5 shrink-0 transition-transform group-hover:translate-x-0.5" />
                                             </span>
