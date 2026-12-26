@@ -277,7 +277,7 @@ export default function BoutiqueHotelCaseStudyPage() {
               <span className="font-bold text-black/80">Seaside Heights Airbnb management</span>
             </Link>
             <Link href={SEASIDE_PARK_CASE_STUDY_PATH} className="p-6 rounded-2xl bg-white border border-black/5 hover:border-primary/20 hover:shadow-lg transition-all">
-              <span className="font-bold text-black/80">1112 NE Central Seaside Park case study</span>
+              <span className="font-bold text-black/80">Seaside Park beach home case study</span>
             </Link>
           </div>
           <p className="mt-8 text-sm text-black/55 text-center">

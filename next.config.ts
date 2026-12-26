@@ -18,6 +18,11 @@ const nextConfig: NextConfig = {
         destination: '/wildwood-airbnb-management',
         permanent: true,
       },
+      {
+        source: '/case-studies/1112-ne-central-seaside-park',
+        destination: '/case-studies/seaside-park-beach-home',
+        permanent: true,
+      },
     ];
   },
   images: {

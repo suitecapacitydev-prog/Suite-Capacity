@@ -2275,10 +2275,10 @@ export const properties: Property[] = [
     "link": "https://suitecapacity.holidayfuture.com/listings/393446"
   },
   {
-    "id": 455210,
+    "id": 411546,
     "hostawayId": 411546,
-    "name": "3BR Beach Home w/ Deck, Peloton, Parking + 6 Beach Passes",
-    "description": "Welcome to your perfect Seaside Park beach escape—a bright, beautifully maintained 3-bedroom, 2.5-bathroom home just one block from the beach. With modern amenities, spacious outdoor living, and a quiet residential setting close to all the local hot spots, this home delivers the ideal Jersey Shore vacation experience.\n\nDesigned for comfort and convenience, the home features a king bedroom + one queen bedroom + one full bedroom, sleeping 6 guests comfortably. Enjoy the ease of an in-unit washer and dryer, plenty of off-street parking, and 6 Seaside Park beach passes included—a huge value for summer travelers.\n\nUnwind on the large outdoor deck, gather in the spacious yard, or get in a workout on the Peloton bike located right in the living room. Whether you're sipping morning coffee outside, this home offers everything needed for a relaxing stay.\nLocated less than a 5-minute walk to the beach, you’ll be close to restaurants, cafes, boardwalk fun, and all the excitement of Seaside—while still enjoying the peace of a quiet, family-friendly neighborhood.\n\n⭐ Property Highlights:\n\n3 Bedrooms | 2.5 Bathrooms | Sleeps 6\n1 King Bed + 1 Queen Bed + 1 Full Bed\nLarge Deck & Spacious Outdoor Area\nPeloton Bike for guest use\nWasher & Dryer in Unit\nOff-Street Parking for multiple vehicles\n6 Beach Passes Included (in-season)\n1 Block to the Beach – less than 5 minutes on foot\nClose to restaurants, bars, boardwalk, and Seaside activities\nLocated in a quiet, safe, highly desirable pocket of Seaside Park\n\nPerfect for family vacations, couples retreats, remote-working by the ocean, or small group getaways, this Seaside Park vacation rental offers the best mix of location, comfort, and coastal charm.\n\nBook your stay today and enjoy the Jersey Shore the way it was meant to be experienced! 🌊🌞",
+    "name": "3-Bedroom Seaside Park Beach Home",
+    "description": "A single-family 3-bedroom beach home in Seaside Park, NJ. The home is set up for a comfortable Jersey Shore stay, with a practical layout, in-unit laundry, and easy access to the beach, restaurants, and local shops.\n\nThis Seaside Park vacation rental works well for families, couples, or a small group looking for a quiet residential setting close to the shore.",
     "houseRules": "Must be 25 to book. Proof of ID will be required.",
     "location": "Seaside Park, US",
     "city": "Seaside Park",
@@ -2288,27 +2288,27 @@ export const properties: Property[] = [
     "bedrooms": 3,
     "bathrooms": 3,
     "images": [
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-Mgt5-MCIPyPn--WqqS05s805zPkmE8vFyjSfxLPWnSWA-691e1c23703b8",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-nrfFbd8GSRAPFIGiv471xXXNxxSENuhIDIwRjVUtLLM-691e1c2fad37e",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-k5g-oSbt3gDXSw3cidPXVh--GVzJneHD--kANjygQ4spI-691e1c3c78ace",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-7Cg12SFyHrOO2EGwiyGUCrUDizRVx5EUX2YvQVKegHI-691e1c6aed020",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-qNGjVijS0GLhprAnjVEB6fC71Mjwvt1G857hGhLqGKw-691e1c29c485d",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-KFYq4YVx--nLCClJ--Ix5nFYTLj--qIyb---Jp--Qh2SXvtw-691e1c59f1090",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-QjRFJ3CKa70sPMP5uiAEfjds--WMSb2LstOptIMuG-oU-691e1c35ba5c3",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-o-EhhB79-l9mqWTXLDngHKldybWut2DS70LLhvPzRas-691e1c62875ff",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-x2Of1qCKd9W3r8JRnXsbGkWeoj96YmA7EKG-6bjm97Q-691e1c432df73",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-MC5l--NxKyU8mqznhjvyNnaPOpLTHVM3CqkqLg5W9hxs-691e1c4a8b75f",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-VaiupvmGHR5dDQs21f907FeF05mtMot1n21VQmd9uI8-691e1c524ae68",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-HThj9rHUvexA6t1m8QTP482321a53e2KmaejuxsF01M-691e1c7f09d31",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-1xUeTU2YLfYaW-ChHzrS9u9BIXNS-dk7NjQVQbGYHVA-691e1c739c622",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-225UI939BChEudpaySFIDlUovfDH0GTrnU0SD7o7Dgs-691e1c8a0c449",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-ypYonkH-O1ygC7j4X0p-KCF5MDdBp7dMr9TWjIu7o68-691e1c1db2740",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-dNe66jHDkexeVAmrq1WCm1jlctVhXs0z8Ua9oVeac3o-691e1c957e0c6",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-9SzpeoIa9YBcY6Uh5g-mQ-w-b3wNWXCRAYLZHF2f35Y-691e1ca0cb966",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-VVWcbqOjfcH8Oi6uj2R26-HJwmf3EbqhnVcOVnyDmcY-691f8b70745b4",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-eEw4dgTLNp8IFL-PnpR2KnznUZG--Y4Ik7pHj2gJmTs4-691f8b7e5bfdd",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-STdEDp4e9BUI4sag83WTZoI5Q648paHM369z4dzbgS4-691f8b8d2513e",
-      "https://hostaway-platform.s3.us-west-2.amazonaws.com/listing/155201-455210-wRlHsgoQc--7p5gwEhoTzyypwLjR--qbCuog9aPgogZJA-691f8b9d4b837"
+      "/images/listings/seaside-park-3br/01.jpg",
+      "/images/listings/seaside-park-3br/02.jpg",
+      "/images/listings/seaside-park-3br/03.jpg",
+      "/images/listings/seaside-park-3br/04.jpg",
+      "/images/listings/seaside-park-3br/05.jpg",
+      "/images/listings/seaside-park-3br/06.jpg",
+      "/images/listings/seaside-park-3br/07.jpg",
+      "/images/listings/seaside-park-3br/08.jpg",
+      "/images/listings/seaside-park-3br/09.jpg",
+      "/images/listings/seaside-park-3br/10.jpg",
+      "/images/listings/seaside-park-3br/11.jpg",
+      "/images/listings/seaside-park-3br/12.jpg",
+      "/images/listings/seaside-park-3br/13.jpg",
+      "/images/listings/seaside-park-3br/14.jpg",
+      "/images/listings/seaside-park-3br/15.jpg",
+      "/images/listings/seaside-park-3br/16.jpg",
+      "/images/listings/seaside-park-3br/17.jpg",
+      "/images/listings/seaside-park-3br/18.jpg",
+      "/images/listings/seaside-park-3br/19.jpg",
+      "/images/listings/seaside-park-3br/20.jpg",
+      "/images/listings/seaside-park-3br/21.jpg"
     ],
     "amenities": {
       "General": [
@@ -2334,12 +2334,10 @@ export const properties: Property[] = [
         "Hot water",
         "Private entrance",
         "Cooking basics",
-        "Garage",
         "WiFi speed (100+ Mbps)",
         "Smart TV",
         "Computer monitor",
         "Desk chair",
-        "Fitness equipment",
         "Clothing storage"
       ],
       "Kitchen & dining": [
@@ -2363,9 +2361,7 @@ export const properties: Property[] = [
         "Wine glasses"
       ],
       "Parking": [
-        "Street parking",
-        "Free parking",
-        "Private parking"
+        "Free parking"
       ],
       "Policy": [
         "Suitable for children",
@@ -2387,7 +2383,6 @@ export const properties: Property[] = [
         "Cleaning products"
       ],
       "Outdoors": [
-        "Deck patio uncovered",
         "Outdoor dining",
         "Outdoor furniture"
       ],
@@ -2401,8 +2396,7 @@ export const properties: Property[] = [
         "Babysitter recommendations"
       ],
       "Entertainment": [
-        "Games",
-        "Exercise equipment"
+        "Games"
       ],
       "Leisure": [
         "Water sports"
@@ -2421,17 +2415,15 @@ export const properties: Property[] = [
         "Contactless Check-In/Out"
       ],
       "Services": [
-        "Butler on request",
         "Housekeeper on request",
-        "Grocery on request",
-        "Site staff on request"
+        "Grocery on request"
       ]
     },
     "reviews": [],
-    "lat": 39.9315032,
-    "lng": -74.0766436,
+    "lat": 39.9268,
+    "lng": -74.0771,
     "rating": 5,
-    "link": "https://suitecapacity.holidayfuture.com/listings/455210"
+    "link": "/guest-list/exclusive/listings/411546"
   },
   {
     "id": 472105,

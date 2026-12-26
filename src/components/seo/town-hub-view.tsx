@@ -85,8 +85,8 @@ export function TownHubView({ market, hub }: TownHubViewProps) {
 
       {hub.slug === 'seaside-park-airbnb-management' && (
         <TownCaseStudyCallout
-          title="Verified Seaside Park result: 1112 NE Central"
-          body="A 3-bedroom, 2.5-bath beach home at 1112 NE Central Ave. The owner reported ~$15,000 in 2025 self-managed gross booking volume. Confirmed 2026 Hostaway arrivals produced $78,952.61 in gross booking volume across 34 bookings, with a 9.7 / 10 average across 20 published guest reviews."
+          title="Verified Seaside Park result: 3-bedroom beach home"
+          body="A single-family 3-bedroom beach home in Seaside Park, NJ. The owner reported ~$15,000 in 2025 self-managed gross booking volume. Confirmed 2026 Hostaway arrivals produced $78,952.61 in gross booking volume across 34 bookings, with a 9.7 / 10 average across 20 published guest reviews."
           href={SEASIDE_PARK_CASE_STUDY_PATH}
           cta="Read the Seaside Park case study"
           metrics={[
