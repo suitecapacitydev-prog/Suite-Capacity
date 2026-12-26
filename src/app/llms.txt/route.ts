@@ -58,7 +58,7 @@ Owners can open STR Blueprint AI, enter a vacation rental, and review a structur
 
 - Case studies hub: ${SITE_URL}/case-studies
 - Seaside Park beach home at 1112 NE Central Ave: ${SITE_URL}/case-studies/1112-ne-central-seaside-park
-- Jersey Shore Stay 21-unit boutique hotel in Seaside Heights: ${SITE_URL}/case-studies/jersey-shore-stay-boutique-hotel
+- Jersey Shore Stay 21-unit boutique hotel in Seaside Heights, NJ. First partial season reached mid-six figures in gross booking volume after a mid-May launch; exact financials redacted for client privacy: ${SITE_URL}/case-studies/jersey-shore-stay-boutique-hotel
 
 ## Contact
 

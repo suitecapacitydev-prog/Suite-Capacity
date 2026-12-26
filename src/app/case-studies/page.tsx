@@ -131,7 +131,7 @@ export default function CaseStudiesPage() {
         <div className="container mx-auto px-6 max-w-4xl">
           <h2 className="text-3xl font-black tracking-tight mb-6 text-center">How these results are sourced</h2>
           <p className="text-lg text-black/70 font-medium leading-relaxed">
-            2026 Seaside Park figures are verified Hostaway confirmed reservations as of December 26, 2026. The 2025 Seaside Park baseline is owner-reported self-management performance and is not independently verified in Hostaway. Jersey Shore Stay figures cover the first partial season from April through November 24, 2026, pulled from Hostaway on November 25, 2026. No prior-year hotel baseline exists, so no year-over-year lift is claimed. Past results do not guarantee future earnings.
+            2026 Seaside Park figures are verified Hostaway confirmed reservations as of December 26, 2026. The 2025 Seaside Park baseline is owner-reported self-management performance and is not independently verified in Hostaway. Jersey Shore Stay figures cover the first partial season from April through November 24, 2026, pulled from Hostaway on November 25, 2026. Exact Jersey Shore Stay dollar figures are redacted for client privacy. No prior-year hotel baseline exists, so no year-over-year lift is claimed. Past results do not guarantee future earnings.
           </p>
         </div>
       </section>

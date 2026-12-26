@@ -100,11 +100,11 @@ export function TownHubView({ market, hub }: TownHubViewProps) {
       {hub.slug === 'seaside-heights-airbnb-management' && (
         <TownCaseStudyCallout
           title="Verified Seaside Heights result: Jersey Shore Stay"
-          body="Jersey Shore Stay is a 21-unit boutique hotel at 135 Grant Ave and 134 Blaine Ave. In its first partial season from April through November 24, 2026, Hostaway recorded $340,273 in gross booking revenue across 554 confirmed bookings, with an 8.85 / 10 average across 272 published guest reviews."
+          body="Jersey Shore Stay is a 21-unit boutique hotel in Seaside Heights, NJ. It launched new to market in mid-May, had all units booked within 2 weeks of launch for Memorial Day weekend, and reached mid-six figures in gross booking volume in its first partial season across 554 confirmed bookings, with an 8.85 / 10 average across 272 published guest reviews. Exact financials redacted for client privacy."
           href={BOUTIQUE_HOTEL_CASE_STUDY_PATH}
           cta="Read the boutique hotel case study"
           metrics={[
-            { value: '$340,273', label: 'First partial season gross' },
+            { value: '$XXX,XXX', label: 'First partial season gross (exact financials redacted for client privacy)' },
             { value: '554', label: 'Confirmed bookings' },
             { value: '8.85 / 10', label: '272 published reviews' },
           ]}

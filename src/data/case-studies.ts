@@ -41,13 +41,13 @@ export const CASE_STUDY_CARDS: CaseStudyCard[] = [
     badge: '21-Unit Boutique Hotel',
     town: 'Seaside Heights',
     propertyName: 'Jersey Shore Stay',
-    title: 'Launching a 21-Unit Seaside Heights Boutique Hotel to $340,273 in Its First Partial Season',
+    title: 'Launching a 21-Unit Seaside Heights Boutique Hotel to Mid-Six Figures in Its First Partial Season',
     summary:
-      'Jersey Shore Stay at 135 Grant Ave and 134 Blaine Ave. First partial season from April through November 24, 2026 produced $340,273 in gross booking revenue across 554 confirmed bookings.',
+      'Jersey Shore Stay is a 21-unit boutique hotel in Seaside Heights, NJ. It launched new to market in mid-May, had all units booked within 2 weeks of launch for Memorial Day weekend, and reached mid-six figures in gross booking volume in its first partial season across 554 confirmed bookings. Exact financials redacted for client privacy.',
     image: BOUTIQUE_HOTEL_CASE_STUDY_IMAGE,
     imageAlt: 'Jersey Shore Stay 21-unit boutique hotel in Seaside Heights',
     metrics: [
-      { value: '$340,273', label: 'First partial season gross' },
+      { value: '$XXX,XXX', label: 'First partial season gross (exact financials redacted for client privacy)' },
       { value: '554', label: 'Confirmed bookings' },
       { value: '8.85 / 10', label: 'Across 272 published reviews' },
     ],
@@ -76,18 +76,17 @@ export interface HotelMonthlyRow {
   occupancy: string;
   adr: string;
   note?: string;
-  amount: number;
 }
 
 export const HOTEL_MONTHLY: HotelMonthlyRow[] = [
-  { month: 'Apr', revenue: '$1,735', nights: '12 nights', occupancy: '2%', adr: '$145 ADR', note: 'Blaine only', amount: 1735 },
-  { month: 'May', revenue: '$26,515', nights: '101 nights', occupancy: '16%', adr: '$263 ADR', amount: 26515 },
-  { month: 'Jun', revenue: '$45,982', nights: '193 nights', occupancy: '31%', adr: '$238 ADR', amount: 45982 },
-  { month: 'Jul', revenue: '$118,572', nights: '426 nights', occupancy: '65%', adr: '$278 ADR', amount: 118572 },
-  { month: 'Aug', revenue: '$95,197', nights: '318 nights', occupancy: '49%', adr: '$299 ADR', amount: 95197 },
-  { month: 'Sep', revenue: '$43,489', nights: '234 nights', occupancy: '37%', adr: '$186 ADR', amount: 43489 },
-  { month: 'Oct', revenue: '$6,857', nights: '54 nights', occupancy: '8%', adr: '$127 ADR', amount: 6857 },
-  { month: 'Nov 1–24', revenue: '$1,927', nights: '15 nights', occupancy: '3%', adr: '$128 ADR', amount: 1927 },
+  { month: 'Apr', revenue: '$X,XXX', nights: '12 nights', occupancy: '2%', adr: '$XXX ADR', note: 'Partial inventory before mid-May launch' },
+  { month: 'May', revenue: '$XX,XXX', nights: '101 nights', occupancy: '16%', adr: '$XXX ADR' },
+  { month: 'Jun', revenue: '$XX,XXX', nights: '193 nights', occupancy: '31%', adr: '$XXX ADR' },
+  { month: 'Jul', revenue: '$XXX,XXX', nights: '426 nights', occupancy: '65%', adr: '$XXX ADR' },
+  { month: 'Aug', revenue: '$XX,XXX', nights: '318 nights', occupancy: '49%', adr: '$XXX ADR' },
+  { month: 'Sep', revenue: '$XX,XXX', nights: '234 nights', occupancy: '37%', adr: '$XXX ADR' },
+  { month: 'Oct', revenue: '$X,XXX', nights: '54 nights', occupancy: '8%', adr: '$XXX ADR' },
+  { month: 'Nov 1–24', revenue: '$X,XXX', nights: '15 nights', occupancy: '3%', adr: '$XXX ADR' },
 ];
 
 export const SEASIDE_PARK_REVIEWS = [
