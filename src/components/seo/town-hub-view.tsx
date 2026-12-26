@@ -3,6 +3,11 @@ import { ClientMarket } from '@/data/markets';
 import { TownHubContent } from '@/data/town-hubs';
 import { RevenueAuditForm } from '@/components/seo/revenue-audit-form';
 import { StrBlueprintCallout, wizardBlueprintHref } from '@/components/seo/str-blueprint-cta';
+import { TownCaseStudyCallout } from '@/components/seo/town-case-study-callout';
+import {
+  BOUTIQUE_HOTEL_CASE_STUDY_PATH,
+  SEASIDE_PARK_CASE_STUDY_PATH,
+} from '@/data/case-studies';
 import { Button } from '@/components/ui/button';
 import { SITE_PHONE } from '@/lib/site-config';
 import Link from 'next/link';
@@ -77,6 +82,34 @@ export function TownHubView({ market, hub }: TownHubViewProps) {
       </section>
 
       <StrBlueprintCallout town={hub.name} />
+
+      {hub.slug === 'seaside-park-airbnb-management' && (
+        <TownCaseStudyCallout
+          title="Verified Seaside Park result: 1112 NE Central"
+          body="A 3-bedroom, 2.5-bath beach home at 1112 NE Central Ave. The owner reported ~$15,000 in 2025 self-managed gross booking volume. Confirmed 2026 Hostaway arrivals produced $78,952.61 in gross booking volume across 34 bookings, with a 9.7 / 10 average across 20 published guest reviews."
+          href={SEASIDE_PARK_CASE_STUDY_PATH}
+          cta="Read the Seaside Park case study"
+          metrics={[
+            { value: '$78,952.61', label: '2026 gross booking volume' },
+            { value: '34', label: 'Confirmed bookings' },
+            { value: '9.7 / 10', label: '20 published reviews' },
+          ]}
+        />
+      )}
+
+      {hub.slug === 'seaside-heights-airbnb-management' && (
+        <TownCaseStudyCallout
+          title="Verified Seaside Heights result: Jersey Shore Stay"
+          body="Jersey Shore Stay is a 21-unit boutique hotel at 135 Grant Ave and 134 Blaine Ave. In its first partial season from April through November 24, 2026, Hostaway recorded $340,273 in gross booking revenue across 554 confirmed bookings, with an 8.85 / 10 average across 272 published guest reviews."
+          href={BOUTIQUE_HOTEL_CASE_STUDY_PATH}
+          cta="Read the boutique hotel case study"
+          metrics={[
+            { value: '$340,273', label: 'First partial season gross' },
+            { value: '554', label: 'Confirmed bookings' },
+            { value: '8.85 / 10', label: '272 published reviews' },
+          ]}
+        />
+      )}
 
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-5xl">

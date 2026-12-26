@@ -95,6 +95,103 @@ export function wizardApplicationJsonLd() {
   };
 }
 
+export function breadcrumbJsonLd(
+  items: { name: string; path: string }[],
+) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.name,
+      item: `${SITE_URL}${item.path === '/' ? '' : item.path}`,
+    })),
+  };
+}
+
+export function articleJsonLd({
+  headline,
+  description,
+  path,
+  datePublished,
+  dateModified,
+  image,
+}: {
+  headline: string;
+  description: string;
+  path: string;
+  datePublished: string;
+  dateModified: string;
+  image: string;
+}) {
+  const pageUrl = `${SITE_URL}${path}`;
+  const imageUrl = image.startsWith('http') ? image : `${SITE_URL}${image}`;
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline,
+    description,
+    datePublished,
+    dateModified,
+    image: imageUrl,
+    mainEntityOfPage: pageUrl,
+    url: pageUrl,
+    author: {
+      '@type': 'Organization',
+      name: SITE_DBA,
+      url: SITE_URL,
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: SITE_DBA,
+      url: SITE_URL,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${SITE_URL}/logo.png`,
+      },
+    },
+  };
+}
+
+export function collectionPageJsonLd({
+  name,
+  description,
+  path,
+  items,
+}: {
+  name: string;
+  description: string;
+  path: string;
+  items: { name: string; path: string; description: string }[];
+}) {
+  const pageUrl = `${SITE_URL}${path}`;
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name,
+    description,
+    url: pageUrl,
+    isPartOf: {
+      '@type': 'WebSite',
+      name: SITE_DBA,
+      url: SITE_URL,
+    },
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: items.map((item, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: item.name,
+        url: `${SITE_URL}${item.path}`,
+        description: item.description,
+      })),
+    },
+  };
+}
+
 export function faqPageJsonLd(
   faqs: { question: string; answer: string }[],
   pageUrl: string,

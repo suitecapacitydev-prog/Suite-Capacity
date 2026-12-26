@@ -23,7 +23,7 @@ export function OwnerResourceLinks({
       <div className="container mx-auto px-6 max-w-5xl">
         <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-4 text-center">{title}</h2>
         <p className="text-lg text-black/60 font-medium leading-relaxed mb-10 text-center">
-          Open a town hub, the ordinance guide, or the local-versus-national management comparison.
+          Open a town hub, verified owner case studies, the ordinance guide, or the local-versus-national management comparison.
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
           {links.map((link) => (

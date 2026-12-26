@@ -54,6 +54,12 @@ Owners can open STR Blueprint AI, enter a vacation rental, and review a structur
 - Jersey Shore short-term rental laws by town: ${SITE_URL}/jersey-shore-short-term-rental-laws
 - Local management vs Evolve, Vacasa, and Awning: ${SITE_URL}/jersey-shore-airbnb-management-vs-evolve-vacasa-awning
 
+## Verified case studies
+
+- Case studies hub: ${SITE_URL}/case-studies
+- Seaside Park beach home at 1112 NE Central Ave: ${SITE_URL}/case-studies/1112-ne-central-seaside-park
+- Jersey Shore Stay 21-unit boutique hotel in Seaside Heights: ${SITE_URL}/case-studies/jersey-shore-stay-boutique-hotel
+
 ## Contact
 
 - Website: ${SITE_URL}

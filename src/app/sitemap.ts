@@ -20,6 +20,8 @@ const STATIC_PATHS = [
   '/markets/smoky-mountains',
   '/blog',
   '/case-studies',
+  '/case-studies/1112-ne-central-seaside-park',
+  '/case-studies/jersey-shore-stay-boutique-hotel',
   '/wizard',
   '/guest-list',
   '/guest-list/exclusive',
@@ -45,7 +47,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${SITE_URL}${path === '/' ? '' : path}`,
     lastModified,
     changeFrequency: path === '/' ? 'weekly' : 'monthly',
-    priority: path === '/' ? 1 : path === '/wizard' ? 0.9 : 0.7,
+    priority:
+      path === '/'
+        ? 1
+        : path === '/wizard'
+          ? 0.9
+          : path.startsWith('/case-studies')
+            ? 0.8
+            : 0.7,
   }));
 
   const marketEntries: MetadataRoute.Sitemap = MARKETS.flatMap((market) => {
