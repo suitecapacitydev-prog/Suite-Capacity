@@ -1,7 +1,14 @@
 export const STR_LAWS_PATH = '/jersey-shore-short-term-rental-laws';
 export const COMPARISON_PATH = '/jersey-shore-airbnb-management-vs-evolve-vacasa-awning';
+export const CASE_STUDIES_PATH = '/case-studies';
+export const SEASIDE_PARK_CASE_STUDY_PATH = '/case-studies/1112-ne-central-seaside-park';
+export const BOUTIQUE_HOTEL_CASE_STUDY_PATH = '/case-studies/jersey-shore-stay-boutique-hotel';
 
 export const OWNER_RESOURCE_LINKS = [
+  {
+    label: 'Verified owner case studies',
+    href: CASE_STUDIES_PATH,
+  },
   {
     label: 'Jersey Shore STR ordinance and permit guide',
     href: STR_LAWS_PATH,
@@ -28,7 +35,25 @@ export const COVERED_TOWN_HUBS = [
 ] as const;
 
 export function townHubRelatedLinks(currentHref: string) {
+  const caseStudyLinks =
+    currentHref === '/seaside-park-airbnb-management'
+      ? [
+          {
+            label: 'Seaside Park case study: 1112 NE Central',
+            href: SEASIDE_PARK_CASE_STUDY_PATH,
+          },
+        ]
+      : currentHref === '/seaside-heights-airbnb-management'
+        ? [
+            {
+              label: 'Jersey Shore Stay boutique hotel case study',
+              href: BOUTIQUE_HOTEL_CASE_STUDY_PATH,
+            },
+          ]
+        : [];
+
   return [
+    ...caseStudyLinks,
     ...COVERED_TOWN_HUBS.filter((town) => town.href !== currentHref).map((town) => ({
       label: `${town.name} owner hub`,
       href: town.href,
