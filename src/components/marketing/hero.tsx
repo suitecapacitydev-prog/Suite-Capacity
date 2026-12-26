@@ -1,12 +1,10 @@
 "use client";
 import { motion } from 'framer-motion';
 import Image from 'next/image';
-import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Phone } from 'lucide-react';
 import { CALENDLY_URL } from '@/lib/constants';
 import { SITE_PHONE } from '@/lib/site-config';
-import { CASE_STUDIES_PATH } from '@/data/case-studies';
 
 const fadeInUp = {
     hidden: { opacity: 0, y: 20 },
@@ -27,15 +25,9 @@ const staggerContainer = {
     },
 };
 
-const HERO_STATS = [
-    { value: '$6.4M+', label: 'Revenue Generated' },
-    { value: '70+', label: 'Properties' },
-    { value: '31%', label: 'Avg. Revenue Increase After Optimization' },
-] as const;
-
 export function Hero() {
     return (
-        <section className="relative overflow-hidden py-24 md:py-36">
+        <section className="relative overflow-hidden pt-24 pb-12 md:pt-36 md:pb-16">
             {/* Background */}
             <div className="absolute inset-0 z-0 pointer-events-none">
                 <div className="relative w-full h-full">
@@ -121,61 +113,14 @@ export function Hero() {
                         </a>
                     </motion.div>
 
-                    {/* Stats + tagline */}
                     <motion.div
                         variants={fadeInUp}
                         className="pt-8 w-full max-w-4xl mx-auto"
                     >
-                        <p className="mb-6 text-lg md:text-2xl font-bold leading-snug tracking-tight font-playfair">
+                        <p className="text-lg md:text-2xl font-bold leading-snug tracking-tight font-playfair">
                             &ldquo;Everything Your Vacation Rental Needs. One Local Management Team.{' '}
                             <span className="text-primary">All done for you!&rdquo;</span>
                         </p>
-                        <div className="glass-panel grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-black/10 px-4 sm:px-6 py-5 rounded-2xl shadow-sm">
-                            {HERO_STATS.map((stat) => {
-                                const content = (
-                                    <>
-                                        <span className="text-2xl md:text-3xl font-black tracking-tight leading-none tabular-nums">
-                                            {stat.value}
-                                        </span>
-                                        <p className="mt-2 min-h-10 flex items-center justify-center max-w-44 text-xs md:text-sm font-bold text-black/60 leading-snug">
-                                            {stat.label}
-                                        </p>
-                                    </>
-                                );
-
-                                if (stat.value === '31%') {
-                                    return (
-                                        <Link
-                                            key={stat.value}
-                                            href={CASE_STUDIES_PATH}
-                                            className="flex flex-col items-center justify-center text-center py-4 first:pt-0 last:pb-0 sm:py-0 sm:px-4 rounded-xl hover:bg-primary/5 transition-colors group"
-                                        >
-                                            {content}
-                                            <span className="mt-2 inline-flex items-center justify-center gap-1 text-xs font-black text-primary text-center leading-snug">
-                                                See our verified case studies
-                                                <ArrowRight className="w-3.5 h-3.5 shrink-0 transition-transform group-hover:translate-x-0.5" />
-                                            </span>
-                                        </Link>
-                                    );
-                                }
-
-                                return (
-                                    <div
-                                        key={stat.value}
-                                        className="flex flex-col items-center justify-center text-center py-4 first:pt-0 last:pb-0 sm:py-0 sm:px-4"
-                                    >
-                                        {content}
-                                    </div>
-                                );
-                            })}
-                        </div>
-                        <Link
-                            href={CASE_STUDIES_PATH}
-                            className="mt-5 inline-flex items-center justify-center gap-2 text-sm font-black uppercase tracking-widest text-primary hover:underline"
-                        >
-                            See our verified case studies
-                            <ArrowRight className="w-4 h-4" />
-                        </Link>
                     </motion.div>
                 </motion.div>
             </div>
