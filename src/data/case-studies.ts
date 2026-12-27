@@ -42,13 +42,13 @@ export const CASE_STUDY_CARDS: CaseStudyCard[] = [
     propertyName: 'Jersey Shore Stay',
     title: 'Launching a 21-Unit Seaside Heights Boutique Hotel to Mid-Six Figures in Its First Partial Season',
     summary:
-      'Jersey Shore Stay is a 21-unit boutique hotel in Seaside Heights, NJ. It launched new to market in mid-May, had all units booked within 2 weeks of launch for Memorial Day weekend, and reached mid-six figures in gross booking volume in its first partial season across 554 confirmed bookings. Exact financials redacted for client privacy.',
+      'Jersey Shore Stay is a 21-unit boutique hotel in Seaside Heights, NJ. It launched new to market in mid-May, had all units booked within 2 weeks of launch for Memorial Day weekend, and reached mid-six figures in first partial-season booking volume under full-service, hands-off management. Exact financials redacted for client privacy.',
     image: BOUTIQUE_HOTEL_CASE_STUDY_IMAGE,
     imageAlt: 'Jersey Shore Stay 21-unit boutique hotel in Seaside Heights',
     metrics: [
       { value: '$XXX,XXX', label: 'First partial season gross (exact financials redacted for client privacy)' },
-      { value: '554', label: 'Confirmed bookings' },
-      { value: '8.85 / 10', label: 'Across 272 published reviews' },
+      { value: '2 weeks', label: 'All units booked for Memorial Day weekend' },
+      { value: 'Hands-off', label: 'Full-service management' },
     ],
   },
 ];

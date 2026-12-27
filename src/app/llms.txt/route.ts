@@ -58,7 +58,7 @@ Owners can open STR Blueprint AI, enter a vacation rental, and review a structur
 
 - Case studies hub: ${SITE_URL}/case-studies
 - Single-family 3-bedroom beach home in Seaside Park, NJ: ${SITE_URL}/case-studies/seaside-park-beach-home
-- Jersey Shore Stay 21-unit boutique hotel in Seaside Heights, NJ. First partial season reached mid-six figures in gross booking volume after a mid-May launch; exact financials redacted for client privacy: ${SITE_URL}/case-studies/jersey-shore-stay-boutique-hotel
+- Jersey Shore Stay 21-unit boutique hotel in Seaside Heights, NJ. Launched new to market in mid-May; all units booked within 2 weeks of launch for Memorial Day weekend; first partial season reached mid-six figures in gross booking volume under full-service, hands-off management; exact financials redacted for client privacy: ${SITE_URL}/case-studies/jersey-shore-stay-boutique-hotel
 
 ## Contact
 

@@ -21,7 +21,7 @@ import { Phone, Sparkles, TrendingUp } from 'lucide-react';
 const HEADLINE =
   'Launching a 21-Unit Seaside Heights Boutique Hotel to Mid-Six Figures in Its First Partial Season';
 const DESCRIPTION =
-  'Verified first partial season results for Jersey Shore Stay, a 21-unit boutique hotel in Seaside Heights, NJ: mid-six figures in gross booking volume after a mid-May launch. Exact financials redacted for client privacy.';
+  'Jersey Shore Stay is a 21-unit boutique hotel in Seaside Heights, NJ. It launched new to market in mid-May, had all units booked within 2 weeks for Memorial Day weekend, and reached mid-six figures in first partial-season booking volume under full-service, hands-off management. Exact financials redacted for client privacy.';
 
 export const metadata: Metadata = {
   title: `${HEADLINE} | Suite Capacity`,
@@ -32,11 +32,9 @@ export const metadata: Metadata = {
 };
 
 const METRICS = [
-  { value: '$XXX,XXX', label: 'Gross booking revenue (exact financials redacted for client privacy)' },
-  { value: '554', label: 'Confirmed bookings' },
-  { value: '1,353', label: 'Room nights stayed' },
-  { value: '$XXX', label: 'Gross ADR (exact financials redacted for client privacy)' },
-  { value: '8.85 / 10', label: '272 published guest reviews' },
+  { value: '$XXX,XXX', label: 'First partial season gross (exact financials redacted for client privacy)' },
+  { value: '2 weeks', label: 'All units booked after mid-May launch for Memorial Day weekend' },
+  { value: 'Hands-off', label: 'Full-service management' },
 ] as const;
 
 export default function BoutiqueHotelCaseStudyPage() {
@@ -49,7 +47,7 @@ export default function BoutiqueHotelCaseStudyPage() {
             description: DESCRIPTION,
             path: BOUTIQUE_HOTEL_CASE_STUDY_PATH,
             datePublished: '2026-11-25',
-            dateModified: '2026-12-26',
+            dateModified: '2026-12-27',
             image: BOUTIQUE_HOTEL_CASE_STUDY_IMAGE,
           }),
           breadcrumbJsonLd([
@@ -81,7 +79,7 @@ export default function BoutiqueHotelCaseStudyPage() {
             {HEADLINE}
           </h1>
           <p className="text-xl text-black/60 font-medium mb-10 leading-relaxed">
-            Jersey Shore Stay is a 21-unit boutique hotel in Seaside Heights, NJ. The inventory includes 7 king rooms, 5 two-queen rooms, 3 penthouses, and additional distinct units. It launched new to market in mid-May and had all units booked within 2 weeks of launch for Memorial Day weekend.
+            Jersey Shore Stay is a 21-unit boutique hotel in Seaside Heights, NJ. It launched new to market in mid-May and had all units booked within 2 weeks of launch for Memorial Day weekend. Suite Capacity ran full-service, hands-off management through a first partial season that reached mid-six figures in booking volume. Exact financials redacted for client privacy. Book a discovery call for deeper operating details.
           </p>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-8">
             <Link href={wizardBlueprintHref('Seaside Heights')}>
@@ -181,9 +179,9 @@ export default function BoutiqueHotelCaseStudyPage() {
               </p>
             </div>
             <div className="p-7 rounded-2xl bg-gray-50 border border-black/5">
-              <h3 className="text-lg font-black mb-2 text-black">Bookings, room nights, and ADR</h3>
+              <h3 className="text-lg font-black mb-2 text-black">Bookings and ADR</h3>
               <p>
-                554 confirmed bookings and 1,353 room nights stayed. Gross ADR is redacted for client privacy.
+                554 confirmed bookings. Gross ADR is redacted for client privacy.
               </p>
             </div>
             <div className="p-7 rounded-2xl bg-gray-50 border border-black/5">
