@@ -100,13 +100,13 @@ export function TownHubView({ market, hub }: TownHubViewProps) {
       {hub.slug === 'seaside-heights-airbnb-management' && (
         <TownCaseStudyCallout
           title="Verified Seaside Heights result: Jersey Shore Stay"
-          body="Jersey Shore Stay is a 21-unit boutique hotel in Seaside Heights, NJ. It launched new to market in mid-May, had all units booked within 2 weeks of launch for Memorial Day weekend, and reached mid-six figures in gross booking volume in its first partial season across 554 confirmed bookings, with an 8.85 / 10 average across 272 published guest reviews. Exact financials redacted for client privacy."
+          body="Jersey Shore Stay is a 21-unit boutique hotel in Seaside Heights, NJ. It launched new to market in mid-May, had all units booked within 2 weeks of launch for Memorial Day weekend, and reached mid-six figures in first partial-season booking volume under full-service, hands-off management. Exact financials redacted for client privacy."
           href={BOUTIQUE_HOTEL_CASE_STUDY_PATH}
           cta="Read the boutique hotel case study"
           metrics={[
             { value: '$XXX,XXX', label: 'First partial season gross (exact financials redacted for client privacy)' },
-            { value: '554', label: 'Confirmed bookings' },
-            { value: '8.85 / 10', label: '272 published reviews' },
+            { value: '2 weeks', label: 'All units booked for Memorial Day weekend' },
+            { value: 'Hands-off', label: 'Full-service management' },
           ]}
         />
       )}

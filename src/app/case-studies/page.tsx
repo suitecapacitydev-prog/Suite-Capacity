@@ -84,7 +84,7 @@ export default function CaseStudiesPage() {
             Verified case studies
           </h2>
           <p className="text-lg text-black/60 font-medium leading-relaxed mb-12 text-center max-w-3xl mx-auto">
-            Each card uses confirmed operating figures. Open the full case study for monthly tables, channel mix, review scores, and the source notes behind every number.
+            Each card leads with the high-level result. Open the full case study or book a discovery call for deeper operating details.
           </p>
           <div className="grid md:grid-cols-2 gap-8">
             {CASE_STUDY_CARDS.map((study) => (
