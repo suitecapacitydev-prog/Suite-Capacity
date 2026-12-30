@@ -14,13 +14,17 @@ export function VerifiedResults() {
             Jersey Shore owner case studies
           </h2>
           <p className="text-lg text-black/60 font-medium leading-relaxed max-w-3xl mx-auto">
-            Two verified Suite Capacity results: a Seaside Park beach home and a 21-unit Seaside Heights boutique hotel. Figures below use only confirmed Hostaway reservations and the owner-reported 2025 baseline where noted.
+            See how Suite Capacity manages Jersey Shore homes and hotels. These case studies cover a Seaside Park beach home, a 21-unit Seaside Heights boutique hotel, and a Lavallette second home.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-8">
-          {CASE_STUDY_CARDS.map((study) => (
-            <Link key={study.href} href={study.href} className="group">
+          {CASE_STUDY_CARDS.map((study, index) => (
+            <Link
+              key={study.href}
+              href={study.href}
+              className={`group ${index === CASE_STUDY_CARDS.length - 1 ? 'md:col-span-2 md:w-[calc(50%-1rem)] md:justify-self-center' : ''}`}
+            >
               <article className="h-full rounded-3xl border border-black/10 bg-gray-50 overflow-hidden hover:border-primary/20 hover:shadow-lg transition-all">
                 <div className="aspect-[16/9] overflow-hidden bg-black/5">
                   <img

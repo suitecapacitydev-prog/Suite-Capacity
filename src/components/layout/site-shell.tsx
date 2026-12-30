@@ -264,6 +264,7 @@ export default function RootLayout({
                             <li><Link href="/case-studies" className="hover:text-primary transition-colors">Case Studies</Link></li>
                             <li><Link href="/case-studies/seaside-park-beach-home" className="hover:text-primary transition-colors">Seaside Park case study</Link></li>
                             <li><Link href="/case-studies/jersey-shore-stay-boutique-hotel" className="hover:text-primary transition-colors">Boutique hotel case study</Link></li>
+                            <li><Link href="/case-studies/lavallette-second-home" className="hover:text-primary transition-colors">Lavallette case study</Link></li>
                             <li><Link href="/jersey-shore-short-term-rental-laws" className="hover:text-primary transition-colors">STR laws by town</Link></li>
                             <li><Link href="/jersey-shore-airbnb-management-vs-evolve-vacasa-awning" className="hover:text-primary transition-colors">Local vs national management</Link></li>
                         </ul>
