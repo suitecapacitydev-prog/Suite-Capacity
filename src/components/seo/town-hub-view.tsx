@@ -6,6 +6,7 @@ import { StrBlueprintCallout, wizardBlueprintHref } from '@/components/seo/str-b
 import { TownCaseStudyCallout } from '@/components/seo/town-case-study-callout';
 import {
   BOUTIQUE_HOTEL_CASE_STUDY_PATH,
+  LAVALLETTE_CASE_STUDY_PATH,
   SEASIDE_PARK_CASE_STUDY_PATH,
 } from '@/data/case-studies';
 import { Button } from '@/components/ui/button';
@@ -107,6 +108,20 @@ export function TownHubView({ market, hub }: TownHubViewProps) {
             { value: '$XXX,XXX', label: 'First partial season gross (exact financials redacted for client privacy)' },
             { value: '2 weeks', label: 'All units booked for Memorial Day weekend' },
             { value: 'Hands-off', label: 'Full-service management' },
+          ]}
+        />
+      )}
+
+      {hub.slug === 'lavallette-airbnb-management' && (
+        <TownCaseStudyCallout
+          title="Verified Lavallette result: second home"
+          body="A 3-bedroom second home in Lavallette, NJ. In 2026 the owners reserved 34 nights across 10 stays for their own use. Suite Capacity managed 28 guest bookings totaling 100 nights and $64,976.59 in gross booking volume, including deposits. Guest reviews averaged 9.4 / 10 across 21 published reviews. There is no prior-revenue baseline, so no lift is claimed."
+          href={LAVALLETTE_CASE_STUDY_PATH}
+          cta="Read the Lavallette case study"
+          metrics={[
+            { value: '$64,976.59', label: '2026 gross booking volume, including deposits' },
+            { value: '28', label: 'Confirmed paid bookings, 100 nights' },
+            { value: '9.4 / 10', label: '21 published reviews' },
           ]}
         />
       )}

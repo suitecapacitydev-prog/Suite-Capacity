@@ -1,10 +1,13 @@
 export const CASE_STUDIES_PATH = '/case-studies';
 export const SEASIDE_PARK_CASE_STUDY_PATH = '/case-studies/seaside-park-beach-home';
 export const BOUTIQUE_HOTEL_CASE_STUDY_PATH = '/case-studies/jersey-shore-stay-boutique-hotel';
+export const LAVALLETTE_CASE_STUDY_PATH = '/case-studies/lavallette-second-home';
 
 export const SEASIDE_PARK_CASE_STUDY_IMAGE = '/images/case-studies/seaside-park-beach-home.jpg';
 
 export const BOUTIQUE_HOTEL_CASE_STUDY_IMAGE = '/images/jersey-shore-hotel.png';
+
+export const LAVALLETTE_CASE_STUDY_IMAGE = '/images/case-studies/lavallette-second-home.jpg';
 
 export interface CaseStudyCard {
   href: string;
@@ -51,6 +54,22 @@ export const CASE_STUDY_CARDS: CaseStudyCard[] = [
       { value: 'Hands-off', label: 'Full-service management' },
     ],
   },
+  {
+    href: LAVALLETTE_CASE_STUDY_PATH,
+    badge: 'Second Home',
+    town: 'Lavallette',
+    propertyName: 'Lavallette Second Home',
+    title: 'Lavallette Second Home: Time for the Owners, Income When Guests Stay',
+    summary:
+      'A 3-bedroom second home in Lavallette, NJ. In 2026 the owners reserved 34 nights across 10 stays for their own use. Suite Capacity managed 28 guest bookings totaling 100 nights and $64,976.59 in gross booking volume, including deposits.',
+    image: LAVALLETTE_CASE_STUDY_IMAGE,
+    imageAlt: 'Patio of a 3-bedroom second home in Lavallette, NJ',
+    metrics: [
+      { value: '$64,976.59', label: '2026 gross booking volume, including deposits' },
+      { value: '28', label: 'Confirmed paid bookings, 100 nights' },
+      { value: '34', label: 'Owner nights across 10 stays' },
+    ],
+  },
 ];
 
 export const SEASIDE_PARK_MONTHLY = [
@@ -87,6 +106,34 @@ export const HOTEL_MONTHLY: HotelMonthlyRow[] = [
   { month: 'Oct', revenue: '$X,XXX', nights: '54 nights', occupancy: '8%', adr: '$XXX ADR' },
   { month: 'Nov 1–24', revenue: '$X,XXX', nights: '15 nights', occupancy: '3%', adr: '$XXX ADR' },
 ];
+
+export const LAVALLETTE_MONTHLY = [
+  { month: 'Jan', revenue: '$0.00', nights: '0 guest nights', occupancy: '0 owner · 9 blocked', amount: 0, guestNights: '0', ownerNights: '0', blockedNights: '9' },
+  { month: 'Feb', revenue: '$0.00', nights: '0 guest nights', occupancy: '0 owner · 28 blocked', amount: 0, guestNights: '0', ownerNights: '0', blockedNights: '28' },
+  { month: 'Mar', revenue: '$2,015.16', nights: '5 guest nights', occupancy: '0 owner · 3 blocked', amount: 2015.16, guestNights: '5', ownerNights: '0', blockedNights: '3' },
+  { month: 'Apr', revenue: '$3,693.24', nights: '14 guest nights', occupancy: '1 owner · 5 blocked', amount: 3693.24, guestNights: '14', ownerNights: '1', blockedNights: '5' },
+  { month: 'May', revenue: '$825.00', nights: '2 guest nights', occupancy: '10 owner · 2 blocked', amount: 825, guestNights: '2', ownerNights: '10', blockedNights: '2' },
+  { month: 'Jun', revenue: '$9,993.23', nights: '13 guest nights', occupancy: '4 owner · 1 blocked', amount: 9993.23, guestNights: '13', ownerNights: '4', blockedNights: '1' },
+  { month: 'Jul', revenue: '$26,460.95', nights: '29 guest nights', occupancy: '1 owner · 0 blocked', amount: 26460.95, guestNights: '29', ownerNights: '1', blockedNights: '0' },
+  { month: 'Aug', revenue: '$11,630.98', nights: '13 guest nights', occupancy: '16 owner · 0 blocked', amount: 11630.98, guestNights: '13', ownerNights: '16', blockedNights: '0' },
+  { month: 'Sep', revenue: '$8,771.28', nights: '16 guest nights', occupancy: '2 owner · 0 blocked', amount: 8771.28, guestNights: '16', ownerNights: '2', blockedNights: '0' },
+  { month: 'Oct', revenue: '$1,586.75', nights: '8 guest nights', occupancy: '0 owner · 0 blocked', amount: 1586.75, guestNights: '8', ownerNights: '0', blockedNights: '0' },
+  { month: 'Nov', revenue: '$0.00', nights: '0 guest nights', occupancy: '0 owner · 30 blocked', amount: 0, guestNights: '0', ownerNights: '0', blockedNights: '30' },
+  { month: 'Dec', revenue: '$0.00', nights: '0 guest nights', occupancy: '0 owner · 31 blocked', amount: 0, guestNights: '0', ownerNights: '0', blockedNights: '31' },
+] as const;
+
+export const LAVALLETTE_REVIEWS = [
+  {
+    quote:
+      'We appreciated how clean it was and the prompt and friendly communication from the host.',
+    source: 'Guest review · July 2026 stay',
+  },
+  {
+    quote:
+      'Such a lovely stay! The space was beautiful, peaceful, and relaxing, with the ocean close by. A wonderful place to unwind!',
+    source: 'Guest review · October 2026 stay',
+  },
+] as const;
 
 export const SEASIDE_PARK_REVIEWS = [
   {

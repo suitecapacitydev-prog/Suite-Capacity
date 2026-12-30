@@ -59,6 +59,7 @@ Owners can open STR Blueprint AI, enter a vacation rental, and review a structur
 - Case studies hub: ${SITE_URL}/case-studies
 - Single-family 3-bedroom beach home in Seaside Park, NJ: ${SITE_URL}/case-studies/seaside-park-beach-home
 - Jersey Shore Stay 21-unit boutique hotel in Seaside Heights, NJ. Launched new to market in mid-May; all units booked within 2 weeks of launch for Memorial Day weekend; first partial season reached mid-six figures in gross booking volume under full-service, hands-off management; exact financials redacted for client privacy: ${SITE_URL}/case-studies/jersey-shore-stay-boutique-hotel
+- 3-bedroom second home in Lavallette, NJ. In 2026 the owners reserved 34 nights across 10 stays for personal use; Suite Capacity managed 28 guest bookings totaling 100 nights and $64,976.59 in gross booking volume, including deposits. No prior-revenue baseline, so no lift is claimed: ${SITE_URL}/case-studies/lavallette-second-home
 
 ## Contact
 

@@ -14,7 +14,7 @@ export function VerifiedResults() {
             Jersey Shore owner case studies
           </h2>
           <p className="text-lg text-black/60 font-medium leading-relaxed max-w-3xl mx-auto">
-            Two verified Suite Capacity results: a Seaside Park beach home and a 21-unit Seaside Heights boutique hotel. Figures below use only confirmed Hostaway reservations and the owner-reported 2025 baseline where noted.
+            Three verified Suite Capacity results: a Seaside Park beach home, a 21-unit Seaside Heights boutique hotel, and a Lavallette second home. Figures below use confirmed reservation records and the owner-reported 2025 Seaside Park baseline where noted. The Lavallette study has no prior-revenue baseline, so no lift is claimed.
           </p>
         </div>
 

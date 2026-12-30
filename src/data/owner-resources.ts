@@ -3,6 +3,7 @@ export const COMPARISON_PATH = '/jersey-shore-airbnb-management-vs-evolve-vacasa
 export const CASE_STUDIES_PATH = '/case-studies';
 export const SEASIDE_PARK_CASE_STUDY_PATH = '/case-studies/seaside-park-beach-home';
 export const BOUTIQUE_HOTEL_CASE_STUDY_PATH = '/case-studies/jersey-shore-stay-boutique-hotel';
+export const LAVALLETTE_CASE_STUDY_PATH = '/case-studies/lavallette-second-home';
 
 export const OWNER_RESOURCE_LINKS = [
   {
@@ -50,7 +51,14 @@ export function townHubRelatedLinks(currentHref: string) {
               href: BOUTIQUE_HOTEL_CASE_STUDY_PATH,
             },
           ]
-        : [];
+        : currentHref === '/lavallette-airbnb-management'
+          ? [
+              {
+                label: 'Lavallette case study: second home',
+                href: LAVALLETTE_CASE_STUDY_PATH,
+              },
+            ]
+          : [];
 
   return [
     ...caseStudyLinks,

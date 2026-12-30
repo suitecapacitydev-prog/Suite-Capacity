@@ -22,6 +22,7 @@ const STATIC_PATHS = [
   '/case-studies',
   '/case-studies/seaside-park-beach-home',
   '/case-studies/jersey-shore-stay-boutique-hotel',
+  '/case-studies/lavallette-second-home',
   '/wizard',
   '/guest-list',
   '/guest-list/exclusive',
