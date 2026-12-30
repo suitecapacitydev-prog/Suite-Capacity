@@ -312,7 +312,7 @@ export default function LavalletteCaseStudyPage() {
         <div className="container mx-auto px-6 max-w-4xl">
           <h2 className="text-3xl font-black tracking-tight mb-6 text-center">Source notes</h2>
           <p className="text-lg text-black/70 font-medium leading-relaxed">
-            2026 figures are from Suite Capacity&apos;s confirmed reservation records as of December 30, 2026. Gross booking volume is not owner profit or payout. There is no prior-revenue baseline, so no lift or year-over-year comparison is claimed. Results vary by property, location, and season, and past results do not guarantee future earnings.
+            2026 figures are from Suite Capacity&apos;s confirmed reservation records as of December 30, 2026. Gross booking volume is not owner profit or payout. Results vary by property, location, and season, and past results do not guarantee future earnings.
           </p>
         </div>
       </section>

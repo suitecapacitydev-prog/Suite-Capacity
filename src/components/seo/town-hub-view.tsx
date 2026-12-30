@@ -115,7 +115,7 @@ export function TownHubView({ market, hub }: TownHubViewProps) {
       {hub.slug === 'lavallette-airbnb-management' && (
         <TownCaseStudyCallout
           title="Verified Lavallette result: second home"
-          body="A 3-bedroom second home in Lavallette, NJ. In 2026 the owners reserved 34 nights across 10 stays for their own use. Suite Capacity managed 28 guest bookings totaling 100 nights and $64,976.59 in gross booking volume, including deposits. Guest reviews averaged 9.4 / 10 across 21 published reviews. There is no prior-revenue baseline, so no lift is claimed."
+          body="A 3-bedroom second home in Lavallette, NJ. In 2026 the owners reserved 34 nights across 10 stays for their own use. Suite Capacity managed 28 guest bookings totaling 100 nights and $64,976.59 in gross booking volume, including deposits. Guest reviews averaged 9.4 / 10 across 21 published reviews."
           href={LAVALLETTE_CASE_STUDY_PATH}
           cta="Read the Lavallette case study"
           metrics={[

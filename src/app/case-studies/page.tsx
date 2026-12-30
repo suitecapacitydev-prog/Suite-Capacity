@@ -56,7 +56,7 @@ export default function CaseStudiesPage() {
             <span className="text-primary">boutique hotel case studies</span>
           </h1>
           <p className="text-xl text-black/60 font-medium mb-10 leading-relaxed max-w-3xl mx-auto">
-            Suite Capacity Property Management publishes only verified local results. These three case studies cover a single-family Seaside Park beach home, a 21-unit Seaside Heights boutique hotel, and a 3-bedroom Lavallette second home, with confirmed reservation figures and clearly labeled owner-reported baselines where they exist.
+            See how Suite Capacity manages Jersey Shore homes and hotels. These case studies cover a Seaside Park beach home, a 21-unit Seaside Heights boutique hotel, and a Lavallette second home.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link href="/wizard">
@@ -87,8 +87,11 @@ export default function CaseStudiesPage() {
             Each card leads with the high-level result. Open the full case study or book a discovery call for deeper operating details.
           </p>
           <div className="grid md:grid-cols-2 gap-8">
-            {CASE_STUDY_CARDS.map((study) => (
-              <article key={study.href} className="rounded-3xl border border-black/10 bg-gray-50 overflow-hidden flex flex-col">
+            {CASE_STUDY_CARDS.map((study, index) => (
+              <article
+                key={study.href}
+                className={`rounded-3xl border border-black/10 bg-gray-50 overflow-hidden flex flex-col ${index === CASE_STUDY_CARDS.length - 1 ? 'md:col-span-2 md:w-[calc(50%-1rem)] md:justify-self-center' : ''}`}
+              >
                 <div className="aspect-[16/9] overflow-hidden bg-black/5">
                   <img src={study.image} alt={study.imageAlt} className="w-full h-full object-cover" />
                 </div>
@@ -131,7 +134,7 @@ export default function CaseStudiesPage() {
         <div className="container mx-auto px-6 max-w-4xl">
           <h2 className="text-3xl font-black tracking-tight mb-6 text-center">How these results are sourced</h2>
           <p className="text-lg text-black/70 font-medium leading-relaxed">
-            2026 Seaside Park figures are verified Hostaway confirmed reservations as of December 26, 2026. The 2025 Seaside Park baseline is owner-reported self-management performance and is not independently verified in Hostaway. Jersey Shore Stay figures cover the first partial season from April through November 24, 2026, pulled from Hostaway on November 25, 2026. Exact Jersey Shore Stay dollar figures are redacted for client privacy. No prior-year hotel baseline exists, so no year-over-year lift is claimed. Lavallette second home figures are from Suite Capacity&apos;s confirmed reservation records as of December 30, 2026. Gross booking volume of $64,976.59 includes deposits. There is no prior-revenue baseline for that home, so no lift is claimed. Past results do not guarantee future earnings.
+            2026 Seaside Park figures are verified Hostaway confirmed reservations as of December 26, 2026. The 2025 Seaside Park baseline is owner-reported self-management performance and is not independently verified in Hostaway. Jersey Shore Stay figures cover the first partial season from April through November 24, 2026, pulled from Hostaway on November 25, 2026. Exact Jersey Shore Stay dollar figures are redacted for client privacy. No prior-year hotel baseline exists, so no year-over-year lift is claimed. Lavallette second home figures are from Suite Capacity&apos;s confirmed reservation records as of December 30, 2026. Gross booking volume of $64,976.59 includes deposits. Past results do not guarantee future earnings.
           </p>
         </div>
       </section>
