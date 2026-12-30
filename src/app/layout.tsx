@@ -5,6 +5,8 @@ import { localBusinessJsonLd } from "@/lib/schema";
 import { SITE_URL } from "@/lib/site-config";
 import "./globals.css";
 
+const GA_MEASUREMENT_ID = "G-VG24FRW4YQ";
+
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
@@ -36,6 +38,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <script
+          async
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}');`,
+          }}
+        />
+      </head>
       <body
         className={`${inter.variable} ${playfair.variable} antialiased`}
         suppressHydrationWarning
